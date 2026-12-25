@@ -21,12 +21,10 @@
     <link rel="preload" href="/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/baloo2-800.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" as="image" href="/assets/cans/strawberry_can.png" />
-    <link
-      rel="preload"
-      as="image"
-      href="https://images.higgs.ai/?default=1&output=webp&w=2048&q=85&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261117_055135_cbfb5a8d-c52b-4358-a6ee-d941c6c42285.png"
-    />
+    <link rel="preload" as="image" type="image/webp" href="/assets/cans/strawberry_can.webp" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" href="/assets/ingredients/straw_whole.webp" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" href="/assets/ingredients/straw_half.webp" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" href="/assets/ingredients/straw_tilted.webp" fetchpriority="high" />
 
     <style>
       @font-face {
@@ -2209,24 +2207,27 @@
               <div class="product-card-media">
                 <div class="product-card-floor" aria-hidden="true"></div>
                 <img
-                  src="/assets/ingredients/choc_square.png"
+                  src="/assets/ingredients/choc_square.webp"
                   alt=""
                   class="product-card-accent product-card-accent--a"
                   loading="lazy"
+                  decoding="async"
                   aria-hidden="true"
                 />
                 <img
-                  src="/assets/ingredients/choc_curl.png"
+                  src="/assets/ingredients/choc_curl.webp"
                   alt=""
                   class="product-card-accent product-card-accent--b"
                   loading="lazy"
+                  decoding="async"
                   aria-hidden="true"
                 />
                 <img
-                  src="/assets/cans/chocolate_can.png"
+                  src="/assets/cans/chocolate_can.webp"
                   alt="Pro Life Chocolate Protein Drink can"
                   class="product-card-can"
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
               <span class="product-card-tag">Rich Cocoa</span>
@@ -2247,21 +2248,28 @@
             <article class="product-card pl-reveal" data-flavor="strawberry" style="--reveal-delay: 140ms">
               <div class="product-card-media">
                 <div class="product-card-floor" aria-hidden="true"></div>
-                <div
-                  class="product-card-accent product-card-accent--a"
-                  data-straw-crop="1"
-                  aria-hidden="true"
-                ></div>
-                <div
-                  class="product-card-accent product-card-accent--b"
-                  data-straw-crop="2"
-                  aria-hidden="true"
-                ></div>
                 <img
-                  src="/assets/cans/strawberry_can.png"
+                  src="/assets/ingredients/straw_whole.webp"
+                  alt=""
+                  class="product-card-accent product-card-accent--a"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <img
+                  src="/assets/ingredients/straw_half.webp"
+                  alt=""
+                  class="product-card-accent product-card-accent--b"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <img
+                  src="/assets/cans/strawberry_can.webp"
                   alt="Pro Life Strawberry Protein Drink can"
                   class="product-card-can"
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
               <span class="product-card-tag">Bright Berry</span>
@@ -2283,24 +2291,27 @@
               <div class="product-card-media">
                 <div class="product-card-floor" aria-hidden="true"></div>
                 <img
-                  src="/assets/ingredients/cookie_whole.png"
+                  src="/assets/ingredients/cookie_whole.webp"
                   alt=""
                   class="product-card-accent product-card-accent--a"
                   loading="lazy"
+                  decoding="async"
                   aria-hidden="true"
                 />
                 <img
-                  src="/assets/ingredients/cookie_half.png"
+                  src="/assets/ingredients/cookie_half.webp"
                   alt=""
                   class="product-card-accent product-card-accent--b"
                   loading="lazy"
+                  decoding="async"
                   aria-hidden="true"
                 />
                 <img
-                  src="/assets/cans/cookies_can.png"
+                  src="/assets/cans/cookies_can.webp"
                   alt="Pro Life Cookies and Cream Protein Drink can"
                   class="product-card-can"
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
               <span class="product-card-tag">Creamy Classic</span>
@@ -2360,10 +2371,12 @@
                 <div class="flavor-prop flavor-prop--3" id="flavor-prop-3" aria-hidden="true"></div>
                 <div class="pl-stage-can-wrap">
                   <img
-                    src="/assets/cans/strawberry_can.png"
+                    src="/assets/cans/strawberry_can.webp"
                     alt="Pro Life Strawberry Protein Drink can"
                     class="flavor-can"
                     id="flavor-can-img"
+                    loading="lazy"
+                    decoding="async"
                   />
                 </div>
               </div>
@@ -2458,25 +2471,28 @@
               <div class="story-visual-halo" aria-hidden="true"></div>
               <span class="story-badge">3 Original Editions</span>
               <img
-                src="/assets/cans/chocolate_can.png"
+                src="/assets/cans/chocolate_can.webp"
                 alt="Pro Life Chocolate Protein Drink can"
                 class="story-can story-can--left"
                 data-parallax="-0.06"
                 loading="lazy"
+                decoding="async"
               />
               <img
-                src="/assets/cans/strawberry_can.png"
+                src="/assets/cans/strawberry_can.webp"
                 alt="Pro Life Strawberry Protein Drink can"
                 class="story-can story-can--center"
                 data-parallax="0.05"
                 loading="lazy"
+                decoding="async"
               />
               <img
-                src="/assets/cans/cookies_can.png"
+                src="/assets/cans/cookies_can.webp"
                 alt="Pro Life Cookies and Cream Protein Drink can"
                 class="story-can story-can--right"
                 data-parallax="-0.04"
                 loading="lazy"
+                decoding="async"
               />
             </div>
           </div>
@@ -2557,20 +2573,22 @@
         <div class="pl-container">
           <div class="cta-banner pl-reveal">
             <img
-              src="/assets/cans/strawberry_can.png"
+              src="/assets/cans/strawberry_can.webp"
               alt=""
               class="cta-peek cta-peek--left"
               data-parallax="0.06"
               aria-hidden="true"
               loading="lazy"
+              decoding="async"
             />
             <img
-              src="/assets/cans/cookies_can.png"
+              src="/assets/cans/cookies_can.webp"
               alt=""
               class="cta-peek cta-peek--right"
               data-parallax="-0.06"
               aria-hidden="true"
               loading="lazy"
+              decoding="async"
             />
             <div class="cta-content">
               <span class="pl-eyebrow">Pro Life Beverages</span>
@@ -2708,9 +2726,6 @@
       (function () {
         "use strict";
 
-        const PROXY = "https://images.higgs.ai/?default=1&output=webp&w=2048&q=85&url=";
-        const sheetUrl = (orig) => PROXY + encodeURIComponent(orig);
-
         const SHADOWS = [
           { cx: 345, cy: 650, w: 170, h: 24 },
           { cx: 720, cy: 716, w: 280, h: 28 },
@@ -2718,60 +2733,50 @@
           { cx: 1045, cy: 760, w: 150, h: 22 },
         ];
 
-        const STRAWBERRY_SHEET = sheetUrl(
-          "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261117_055135_cbfb5a8d-c52b-4358-a6ee-d941c6c42285.png"
-        );
-
         const FLAVOURS = [
           {
             name: "Strawberry",
             word: "Strawberry",
             bg: "#E892A3",
-            can: { src: "/assets/cans/strawberry_can.png", x: 592, y: 96, w: 256, ratio: 1760 / 720 },
-            sheet: STRAWBERRY_SHEET,
-            items: {
-              1: [1190, 216, 561, 653], // whole strawberry
-              2: [257, 1168, 604, 662], // strawberry half
-              3: [1240, 1169, 632, 686], // whole strawberry, tilted
-            },
+            can: { src: "/assets/cans/strawberry_can.webp", x: 592, y: 96, w: 256, ratio: 1418 / 580 },
             pieces: [
-              { item: 1, x: 372, y: 142, w: 128, rot: 0, mirror: false, layer: "fruit" },
-              { item: 2, x: 960, y: 225, w: 122, rot: 20, mirror: false, layer: "fruit" },
-              { item: 3, x: 290, y: 455, w: 140, rot: -10, mirror: false, layer: "fruit" },
-              { item: 3, x: 1246, y: 432, w: 136, rot: 15, mirror: false, layer: "fruit" },
-              { item: 2, x: 965, y: 558, w: 148, rot: -15, mirror: false, layer: "fruit" },
-              { item: 1, x: -10, y: 555, w: 245, rot: 0, mirror: false, layer: "corner" },
-              { item: 1, x: 1285, y: 35, w: 200, rot: 20, mirror: false, layer: "corner" },
+              { src: "/assets/ingredients/straw_whole.webp", ratio: 360 / 309, x: 372, y: 142, w: 128, rot: 0, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/straw_half.webp", ratio: 360 / 328, x: 960, y: 225, w: 122, rot: 20, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/straw_tilted.webp", ratio: 360 / 332, x: 290, y: 455, w: 140, rot: -10, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/straw_tilted.webp", ratio: 360 / 332, x: 1246, y: 432, w: 136, rot: 15, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/straw_half.webp", ratio: 360 / 328, x: 965, y: 558, w: 148, rot: -15, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/straw_whole.webp", ratio: 360 / 309, x: -10, y: 555, w: 245, rot: 0, mirror: false, layer: "corner" },
+              { src: "/assets/ingredients/straw_whole.webp", ratio: 360 / 309, x: 1285, y: 35, w: 200, rot: 20, mirror: false, layer: "corner" },
             ],
           },
           {
             name: "Cookies & Cream",
             word: "Cookies",
             bg: "#C2B5A5",
-            can: { src: "/assets/cans/cookies_can.png", x: 592, y: 96, w: 256, ratio: 1760 / 720 },
+            can: { src: "/assets/cans/cookies_can.webp", x: 592, y: 96, w: 256, ratio: 1418 / 580 },
             pieces: [
-              { src: "/assets/ingredients/cookie_whole.png", ratio: 340 / 400, x: 368, y: 162, w: 148, rot: -12, mirror: false, layer: "fruit" },
-              { src: "/assets/ingredients/cookie_half.png", ratio: 332 / 390, x: 952, y: 230, w: 156, rot: 14, mirror: false, layer: "fruit" },
-              { src: "/assets/ingredients/cookie_crumbs.png", ratio: 328 / 344, x: 278, y: 472, w: 152, rot: -6, mirror: false, layer: "fruit" },
-              { src: "/assets/ingredients/cookie_whole.png", ratio: 340 / 400, x: 1205, y: 452, w: 150, rot: 18, mirror: true, layer: "fruit" },
-              { src: "/assets/ingredients/cookie_half.png", ratio: 332 / 390, x: 950, y: 575, w: 152, rot: -18, mirror: true, layer: "fruit" },
-              { src: "/assets/ingredients/cookie_whole.png", ratio: 340 / 400, x: -24, y: 590, w: 268, rot: 10, mirror: false, layer: "corner" },
-              { src: "/assets/ingredients/cookie_crumbs.png", ratio: 328 / 344, x: 1272, y: 26, w: 214, rot: -15, mirror: false, layer: "corner" },
+              { src: "/assets/ingredients/cookie_whole.webp", ratio: 306 / 360, x: 368, y: 162, w: 148, rot: -12, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/cookie_half.webp", ratio: 306 / 360, x: 952, y: 230, w: 156, rot: 14, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/cookie_crumbs.webp", ratio: 328 / 344, x: 278, y: 472, w: 152, rot: -6, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/cookie_whole.webp", ratio: 306 / 360, x: 1205, y: 452, w: 150, rot: 18, mirror: true, layer: "fruit" },
+              { src: "/assets/ingredients/cookie_half.webp", ratio: 306 / 360, x: 950, y: 575, w: 152, rot: -18, mirror: true, layer: "fruit" },
+              { src: "/assets/ingredients/cookie_whole.webp", ratio: 306 / 360, x: -24, y: 590, w: 268, rot: 10, mirror: false, layer: "corner" },
+              { src: "/assets/ingredients/cookie_crumbs.webp", ratio: 328 / 344, x: 1272, y: 26, w: 214, rot: -15, mirror: false, layer: "corner" },
             ],
           },
           {
             name: "Chocolate",
             word: "Chocolate",
             bg: "#9B705A",
-            can: { src: "/assets/cans/chocolate_can.png", x: 592, y: 96, w: 256, ratio: 1760 / 720 },
+            can: { src: "/assets/cans/chocolate_can.webp", x: 592, y: 96, w: 256, ratio: 1418 / 580 },
             pieces: [
-              { src: "/assets/ingredients/choc_square.png", ratio: 317 / 344, x: 378, y: 156, w: 132, rot: -8, mirror: false, layer: "fruit" },
-              { src: "/assets/ingredients/choc_double.png", ratio: 230 / 416, x: 956, y: 252, w: 162, rot: 10, mirror: false, layer: "fruit" },
-              { src: "/assets/ingredients/choc_curl.png", ratio: 249 / 370, x: 274, y: 486, w: 166, rot: -6, mirror: false, layer: "fruit" },
-              { src: "/assets/ingredients/choc_square.png", ratio: 317 / 344, x: 1218, y: 450, w: 140, rot: 22, mirror: true, layer: "fruit" },
-              { src: "/assets/ingredients/choc_double.png", ratio: 230 / 416, x: 948, y: 596, w: 166, rot: -14, mirror: true, layer: "fruit" },
-              { src: "/assets/ingredients/choc_square.png", ratio: 317 / 344, x: -20, y: 585, w: 254, rot: 16, mirror: false, layer: "corner" },
-              { src: "/assets/ingredients/choc_curl.png", ratio: 249 / 370, x: 1255, y: 38, w: 238, rot: -12, mirror: true, layer: "corner" },
+              { src: "/assets/ingredients/choc_square.webp", ratio: 317 / 344, x: 378, y: 156, w: 132, rot: -8, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/choc_double.webp", ratio: 199 / 360, x: 956, y: 252, w: 162, rot: 10, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/choc_curl.webp", ratio: 242 / 360, x: 274, y: 486, w: 166, rot: -6, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/choc_square.webp", ratio: 317 / 344, x: 1218, y: 450, w: 140, rot: 22, mirror: true, layer: "fruit" },
+              { src: "/assets/ingredients/choc_double.webp", ratio: 199 / 360, x: 948, y: 596, w: 166, rot: -14, mirror: true, layer: "fruit" },
+              { src: "/assets/ingredients/choc_square.webp", ratio: 317 / 344, x: -20, y: 585, w: 254, rot: 16, mirror: false, layer: "corner" },
+              { src: "/assets/ingredients/choc_curl.webp", ratio: 242 / 360, x: 1255, y: 38, w: 238, rot: -12, mirror: true, layer: "corner" },
             ],
           },
         ];
@@ -2856,18 +2861,6 @@
           return val < min ? min : val > max ? max : val;
         }
 
-        function applyCrop(el, url, box, targetW) {
-          const [bx, by, bw, bh] = box;
-          const s = targetW / bw;
-          const bgSize = 2048 * s;
-          el.style.backgroundImage = `url("${url}")`;
-          el.style.width = `calc(${targetW} * var(--u))`;
-          el.style.height = `calc(${bh * s} * var(--u))`;
-          el.style.backgroundSize = `calc(${bgSize} * var(--u)) calc(${bgSize} * var(--u))`;
-          el.style.backgroundPosition = `calc(${-bx * s} * var(--u)) calc(${-by * s} * var(--u))`;
-          el.style.backgroundRepeat = "no-repeat";
-        }
-
         function applyStandalone(el, url, targetW, ratio) {
           el.style.backgroundImage = `url("${url}")`;
           el.style.width = `calc(${targetW} * var(--u))`;
@@ -2878,19 +2871,26 @@
         }
 
         function buildDOM() {
-          // Preload all cans, sheets, and standalone ingredient images
-          const preloadUrls = new Set();
-          FLAVOURS.forEach((f) => {
-            preloadUrls.add(f.can.src);
-            if (f.sheet) preloadUrls.add(f.sheet);
+          // Defer off-screen slide preloading so Slide 0 renders instantaneously
+          const deferredUrls = new Set();
+          FLAVOURS.slice(1).forEach((f) => {
+            deferredUrls.add(f.can.src);
             f.pieces.forEach((p) => {
-              if (p.src) preloadUrls.add(p.src);
+              if (p.src) deferredUrls.add(p.src);
             });
           });
-          preloadUrls.forEach((url) => {
-            const img = new Image();
-            img.src = url;
-          });
+          const runPreload = () => {
+            deferredUrls.forEach((url) => {
+              const img = new Image();
+              img.decoding = "async";
+              img.src = url;
+            });
+          };
+          if ("requestIdleCallback" in window) {
+            requestIdleCallback(runPreload, { timeout: 1200 });
+          } else {
+            setTimeout(runPreload, 350);
+          }
 
           FLAVOURS.forEach((flavour, idx) => {
             // Slide section
@@ -2950,15 +2950,8 @@
               const inner = document.createElement("div");
               inner.className = "fruit-inner";
 
-              if (p.src) {
-                outer.style.height = `calc(${p.w * p.ratio} * var(--u))`;
-                applyStandalone(inner, p.src, p.w, p.ratio);
-              } else {
-                const box = flavour.items[p.item];
-                const s = p.w / box[2];
-                outer.style.height = `calc(${box[3] * s} * var(--u))`;
-                applyCrop(inner, flavour.sheet, box, p.w);
-              }
+              outer.style.height = `calc(${p.w * p.ratio} * var(--u))`;
+              applyStandalone(inner, p.src, p.w, p.ratio);
 
               inner.style.width = "100%";
               inner.style.height = "100%";
@@ -3438,32 +3431,6 @@
            BELOW-HERO INTERACTIONS & MOTION SYSTEM
            =================================================================== */
 
-        // Helper: apply exact Strawberry sheet crop inside any box
-        const STRAW_BOXES = {
-          1: [1190, 216, 561, 653],
-          2: [257, 1168, 604, 662],
-          3: [1240, 1169, 632, 686],
-        };
-
-        function setStrawCropEl(el, itemId, boxPx) {
-          const [bx, by, bw, bh] = STRAW_BOXES[itemId];
-          const s = boxPx / Math.max(bw, bh);
-          const w = bw * s;
-          const h = bh * s;
-          el.style.width = `${w}px`;
-          el.style.height = `${h}px`;
-          el.style.backgroundImage = `url("${STRAWBERRY_SHEET}")`;
-          el.style.backgroundSize = `${2048 * s}px ${2048 * s}px`;
-          el.style.backgroundPosition = `${-bx * s}px ${-by * s}px`;
-          el.style.backgroundRepeat = "no-repeat";
-        }
-
-        // Populate Strawberry product card floating accents
-        document.querySelectorAll("[data-straw-crop]").forEach((el) => {
-          const itemId = Number(el.getAttribute("data-straw-crop")) || 1;
-          setStrawCropEl(el, itemId, itemId === 1 ? 68 : 62);
-        });
-
         // 1. Floating Glassmorphic Navigation Bar (shows cleanly after scrolling past Hero)
         const glassWrap = document.getElementById("glass-nav-wrap");
         const glassBurger = document.getElementById("glass-burger");
@@ -3608,12 +3575,12 @@
             profile: "Sweet & Bright",
             texture: "Silky Smooth",
             serve: "Ice Cold",
-            can: "/assets/cans/strawberry_can.png",
+            can: "/assets/cans/strawberry_can.webp",
             alt: "Pro Life Strawberry Protein Drink can",
             props: [
-              { type: "straw", item: 1, size: 96, rot: -10 },
-              { type: "straw", item: 2, size: 102, rot: 14 },
-              { type: "straw", item: 3, size: 70, rot: -18 },
+              { src: "/assets/ingredients/straw_whole.webp", size: 96, rot: -10 },
+              { src: "/assets/ingredients/straw_half.webp", size: 102, rot: 14 },
+              { src: "/assets/ingredients/straw_tilted.webp", size: 70, rot: -18 },
             ],
           },
           cookies: {
@@ -3624,12 +3591,12 @@
             profile: "Creamy & Rich",
             texture: "Velvet Finish",
             serve: "Well Chilled",
-            can: "/assets/cans/cookies_can.png",
+            can: "/assets/cans/cookies_can.webp",
             alt: "Pro Life Cookies and Cream Protein Drink can",
             props: [
-              { type: "img", src: "/assets/ingredients/cookie_whole.png", size: 96, rot: -12 },
-              { type: "img", src: "/assets/ingredients/cookie_half.png", size: 104, rot: 12 },
-              { type: "img", src: "/assets/ingredients/cookie_crumbs.png", size: 78, rot: -8 },
+              { src: "/assets/ingredients/cookie_whole.webp", size: 96, rot: -12 },
+              { src: "/assets/ingredients/cookie_half.webp", size: 104, rot: 12 },
+              { src: "/assets/ingredients/cookie_crumbs.webp", size: 78, rot: -8 },
             ],
           },
           chocolate: {
@@ -3640,12 +3607,12 @@
             profile: "Smooth Cocoa",
             texture: "Full & Creamy",
             serve: "Chilled",
-            can: "/assets/cans/chocolate_can.png",
+            can: "/assets/cans/chocolate_can.webp",
             alt: "Pro Life Chocolate Protein Drink can",
             props: [
-              { type: "img", src: "/assets/ingredients/choc_square.png", size: 88, rot: -12 },
-              { type: "img", src: "/assets/ingredients/choc_double.png", size: 108, rot: 8 },
-              { type: "img", src: "/assets/ingredients/choc_curl.png", size: 84, rot: -6 },
+              { src: "/assets/ingredients/choc_square.webp", size: 88, rot: -12 },
+              { src: "/assets/ingredients/choc_double.webp", size: 108, rot: 8 },
+              { src: "/assets/ingredients/choc_curl.webp", size: 84, rot: -6 },
             ],
           },
         };
@@ -3674,20 +3641,13 @@
         function renderFlavorProps(props) {
           flavorPropEls.forEach((el, idx) => {
             const p = props[idx];
-            el.style.backgroundImage = "";
-            el.style.backgroundSize = "";
-            el.style.backgroundPosition = "";
+            el.style.width = `${p.size}px`;
+            el.style.height = `${p.size}px`;
             el.style.transform = `rotate(${p.rot}deg)`;
-            if (p.type === "straw") {
-              setStrawCropEl(el, p.item, p.size);
-            } else {
-              el.style.width = `${p.size}px`;
-              el.style.height = `${p.size}px`;
-              el.style.backgroundImage = `url("${p.src}")`;
-              el.style.backgroundSize = "contain";
-              el.style.backgroundPosition = "center";
-              el.style.backgroundRepeat = "no-repeat";
-            }
+            el.style.backgroundImage = `url("${p.src}")`;
+            el.style.backgroundSize = "contain";
+            el.style.backgroundPosition = "center";
+            el.style.backgroundRepeat = "no-repeat";
           });
         }
 
