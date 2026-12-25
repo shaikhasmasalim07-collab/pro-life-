@@ -1,0 +1,6 @@
+{
+  "name": "Blendy — Real fruit smoothies",
+  "description": "Single-screen Blendy smoothie flavour slider hero featuring Berry, Kiwi, Banana, and Strawberry with parallax fruit layers and measured panel-wipe transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

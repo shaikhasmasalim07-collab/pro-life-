@@ -1,0 +1,3814 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pro Life — Protein drinks</title>
+    <meta
+      name="description"
+      content="Single-screen Pro Life protein drink slider hero featuring Strawberry, Cookies &amp; Cream, and Chocolate cans with matching floating ingredients and parallax panel-wipe transitions."
+    />
+    <meta property="og:title" content="Pro Life — Protein drinks" />
+    <meta
+      property="og:description"
+      content="Single-screen Pro Life protein drink slider hero featuring Strawberry, Cookies &amp; Cream, and Chocolate cans with matching floating ingredients and parallax panel-wipe transitions."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preload" href="/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/poppins-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/baloo2-800.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" href="/assets/cans/strawberry_can.png" />
+    <link
+      rel="preload"
+      as="image"
+      href="https://images.higgs.ai/?default=1&output=webp&w=2048&q=85&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261117_055135_cbfb5a8d-c52b-4358-a6ee-d941c6c42285.png"
+    />
+
+    <style>
+      @font-face {
+        font-family: "Poppins";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/fonts/poppins-400.woff2") format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+          U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: "Poppins";
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/fonts/poppins-500.woff2") format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+          U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: "Poppins";
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/fonts/poppins-600.woff2") format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+          U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: "Poppins";
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/fonts/poppins-700.woff2") format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+          U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: "Baloo 2";
+        font-style: normal;
+        font-weight: 800;
+        font-display: swap;
+        src: url("/fonts/baloo2-800.woff2") format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+          U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+
+      :root {
+        --u: 1px;
+        --fy: 0px;
+        --n: clamp(0.5px, min(100vw / 1440, 100vh / 900), 1.3px);
+        --ui-shadow: 0 1px 6px rgba(90, 70, 40, 0.18);
+      }
+
+      html.is-mobile {
+        --n: 1px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        scroll-behavior: smooth;
+        overflow-x: clip;
+      }
+
+      body {
+        width: 100%;
+        min-height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: clip;
+        background: #f7f3ee;
+        color: #261a14;
+        font-family: "Poppins", system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        touch-action: pan-y;
+      }
+
+      /* Preserved Full-Viewport Hero Wrapper */
+      .hero-section {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        height: 100svh;
+        overflow: hidden;
+        background: #e892a3;
+        color: #ffffff;
+      }
+
+      /* Stage & Slides */
+      .stage {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        user-select: none;
+        -webkit-user-select: none;
+        touch-action: pan-y;
+      }
+
+      .slide {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        visibility: hidden;
+        z-index: 0;
+        will-change: clip-path;
+      }
+
+      .slide.is-active {
+        visibility: visible;
+        z-index: 2;
+      }
+
+      .slide.is-incoming {
+        visibility: visible;
+        z-index: 1;
+      }
+
+      .frame {
+        position: absolute;
+        width: calc(1440 * var(--u));
+        height: calc(900 * var(--u));
+        left: calc(50% - 720 * var(--u));
+        top: calc(50% - 450 * var(--u) + var(--fy));
+        pointer-events: none;
+      }
+
+      .layer {
+        position: absolute;
+        inset: 0;
+        will-change: transform;
+      }
+
+      /* Layer: Word */
+      .flavour-word {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", system-ui, sans-serif;
+        font-weight: 700;
+        line-height: 1;
+        white-space: nowrap;
+        color: #ffffff;
+        text-align: center;
+      }
+
+      /* Layer: Floor Shadows */
+      .floor-shadow {
+        position: absolute;
+        border-radius: 50%;
+        background: radial-gradient(closest-side, rgba(60, 40, 80, 0.22), transparent);
+        filter: blur(calc(4 * var(--u)));
+      }
+
+      /* Layer: Bottle */
+      .bottle-sprite {
+        position: absolute;
+        background-repeat: no-repeat;
+      }
+
+      /* Layers: Fruit & Corner */
+      .layer-corner {
+        filter: blur(calc(9 * var(--u)));
+      }
+
+      .fruit-outer {
+        position: absolute;
+      }
+
+      .fruit-outer.is-mirrored {
+        transform: scaleX(-1);
+      }
+
+      .fruit-inner {
+        width: 100%;
+        height: 100%;
+        background-repeat: no-repeat;
+        transform: rotate(var(--rot, 0deg));
+        animation-name: bob;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+        will-change: transform;
+      }
+
+      @keyframes bob {
+        from {
+          transform: translateY(calc(-7 * var(--u))) rotate(calc(var(--rot, 0deg) - 3deg));
+        }
+        to {
+          transform: translateY(calc(7 * var(--u))) rotate(calc(var(--rot, 0deg) + 3deg));
+        }
+      }
+
+      /* Hero UI Overlay (positioned inside hero-section so it stays pixel-identical) */
+      .ui {
+        position: absolute;
+        inset: 0;
+        z-index: 10;
+        pointer-events: none;
+      }
+
+      .ui a,
+      .ui button {
+        pointer-events: auto;
+        background: none;
+        border: none;
+        color: #ffffff;
+        font: inherit;
+        cursor: pointer;
+        text-decoration: none;
+        padding: 0;
+        margin: 0;
+        text-shadow: var(--ui-shadow);
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      .ui a:focus-visible,
+      .ui button:focus-visible {
+        outline: 2px solid rgba(255, 255, 255, 0.85);
+        outline-offset: 4px;
+        border-radius: 4px;
+      }
+
+      .ui-header {
+        position: absolute;
+        left: calc(50 * var(--n));
+        right: calc(50 * var(--n));
+        top: calc(26 * var(--n));
+        height: calc(50 * var(--n));
+        display: flex;
+        align-items: center;
+      }
+
+      .logo {
+        font-family: "Baloo 2", system-ui, sans-serif;
+        font-weight: 800;
+        font-size: calc(51 * var(--n));
+        letter-spacing: -0.02em;
+        line-height: 1;
+        text-shadow: var(--ui-shadow);
+        display: inline-block;
+      }
+
+      .tabs {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        top: calc(26 * var(--n));
+        height: calc(50 * var(--n));
+        display: flex;
+        align-items: center;
+        gap: calc(72 * var(--n));
+        font-family: "Poppins", system-ui, sans-serif;
+        font-weight: 500;
+        font-size: calc(21 * var(--n));
+      }
+
+      .tab-btn {
+        padding: calc(6 * var(--n)) 0;
+        line-height: 1.2;
+        white-space: nowrap;
+        position: relative;
+      }
+
+      .tab-underline {
+        position: absolute;
+        left: 0;
+        bottom: calc(-2 * var(--n));
+        height: 2px;
+        width: 0;
+        border-radius: 2px;
+        background: #ffffff;
+        box-shadow: var(--ui-shadow);
+        pointer-events: none;
+        transform: translateX(0);
+        transition:
+          transform 0.6s cubic-bezier(0.65, 0, 0.35, 1),
+          width 0.6s cubic-bezier(0.65, 0, 0.35, 1);
+      }
+
+      .account {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: calc(22 * var(--n));
+        font-family: "Poppins", system-ui, sans-serif;
+        font-weight: 500;
+        font-size: calc(21 * var(--n));
+        white-space: nowrap;
+      }
+
+      .account-sep {
+        opacity: 0.9;
+        text-shadow: var(--ui-shadow);
+        user-select: none;
+      }
+
+      .shop-now {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: calc(36 * var(--n));
+        font-family: "Poppins", system-ui, sans-serif;
+        font-weight: 600;
+        font-size: calc(21 * var(--n));
+        letter-spacing: 0.2em;
+        line-height: 1.2;
+        padding: calc(10 * var(--n)) calc(16 * var(--n));
+        white-space: nowrap;
+      }
+
+      .arrow-btn {
+        position: absolute;
+        bottom: calc(30 * var(--n));
+        width: calc(52 * var(--n));
+        height: calc(52 * var(--n));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .arrow-prev {
+        left: calc(36 * var(--n));
+      }
+
+      .arrow-next {
+        right: calc(36 * var(--n));
+      }
+
+      .arrow-btn svg {
+        width: calc(28 * var(--n));
+        height: calc(28 * var(--n));
+        display: block;
+        filter: drop-shadow(0 1px 6px rgba(90, 70, 40, 0.18));
+      }
+
+      /* Reveal initial state */
+      .reveal-hidden {
+        opacity: 0;
+        translate: 0 14px;
+      }
+
+      /* Mobile & Tablet Portrait Layout */
+      html.is-mobile .ui-header {
+        left: 20px;
+        right: 20px;
+        top: 16px;
+        height: 40px;
+      }
+
+      html.is-mobile .logo {
+        font-size: 34px;
+      }
+
+      html.is-mobile .account {
+        font-size: 15px;
+        gap: 10px;
+      }
+
+      html.is-mobile .tabs {
+        top: 52px;
+        height: auto;
+        gap: 18px;
+        font-size: 14px;
+      }
+
+      html.is-mobile .tab-btn {
+        padding: 6px 0;
+      }
+
+      html.is-mobile .tab-underline {
+        bottom: -2px;
+      }
+
+      html.is-mobile .shop-now {
+        font-size: 15px;
+        bottom: 22px;
+        padding: 10px 14px;
+      }
+
+      html.is-mobile .arrow-btn {
+        width: 48px;
+        height: 48px;
+        bottom: 12px;
+      }
+
+      html.is-mobile .arrow-prev {
+        left: 8px;
+      }
+
+      html.is-mobile .arrow-next {
+        right: 8px;
+      }
+
+      html.is-mobile .arrow-btn svg {
+        width: 24px;
+        height: 24px;
+      }
+
+      /* Reduced motion */
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .fruit-inner {
+          animation: none;
+          transform: rotate(var(--rot, 0deg));
+        }
+        .tab-underline {
+          transition: none;
+        }
+        .reveal-hidden {
+          opacity: 1;
+          translate: 0 0;
+        }
+        .pl-reveal {
+          opacity: 1 !important;
+          transform: none !important;
+          transition: none !important;
+        }
+        .pl-blob,
+        .pl-stage-can-wrap {
+          animation: none !important;
+        }
+      }
+
+      /* =====================================================================
+         PRO LIFE — PREMIUM MINIMALIST DESIGN SYSTEM (BELOW HERO)
+         ===================================================================== */
+      :root {
+        --pl-bg: #f7f3ee;
+        --pl-surface: #f4efe8;
+        --pl-surface-soft: #faf7f3;
+        --pl-ink: #241812;
+        --pl-ink-muted: #68584e;
+        --pl-ink-subtle: #8b7b70;
+        --pl-border: rgba(255, 255, 255, 0.78);
+        --pl-border-dark: rgba(68, 48, 36, 0.08);
+        --pl-neu-out: 16px 16px 36px rgba(169, 152, 134, 0.24),
+          -12px -12px 30px rgba(255, 255, 255, 0.9);
+        --pl-neu-out-sm: 10px 10px 24px rgba(169, 152, 134, 0.22),
+          -8px -8px 20px rgba(255, 255, 255, 0.88);
+        --pl-neu-in: inset 6px 6px 14px rgba(169, 152, 134, 0.22),
+          inset -6px -6px 14px rgba(255, 255, 255, 0.86);
+        --pl-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+        --pl-choc: #6d4330;
+        --pl-choc-deep: #3d2419;
+        --pl-choc-soft: #ebd9ce;
+        --pl-straw: #cf526e;
+        --pl-straw-deep: #7f2940;
+        --pl-straw-soft: #fbe5ea;
+        --pl-cookie: #3e332c;
+        --pl-cookie-deep: #241d19;
+        --pl-cookie-soft: #ece5da;
+      }
+
+      /* Floating Glassmorphic Navigation Bar (appears smoothly below the Hero) */
+      .glass-nav-wrap {
+        position: fixed;
+        top: 18px;
+        left: 0;
+        right: 0;
+        z-index: 60;
+        display: flex;
+        justify-content: center;
+        padding: 0 20px;
+        pointer-events: none;
+        opacity: 0;
+        transform: translateY(-20px) scale(0.985);
+        transition:
+          opacity 0.45s var(--pl-ease),
+          transform 0.55s var(--pl-ease);
+      }
+
+      .glass-nav-wrap.is-visible {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+
+      .glass-nav {
+        pointer-events: none;
+        width: 100%;
+        max-width: 1120px;
+        height: 62px;
+        padding: 0 12px 0 26px;
+        border-radius: 999px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(22px) saturate(165%);
+        -webkit-backdrop-filter: blur(22px) saturate(165%);
+        border: 1px solid rgba(255, 255, 255, 0.85);
+        box-shadow:
+          0 16px 40px rgba(62, 42, 30, 0.1),
+          0 1px 0 rgba(255, 255, 255, 0.9) inset;
+      }
+
+      .glass-nav-wrap.is-visible .glass-nav {
+        pointer-events: auto;
+      }
+
+      .glass-brand {
+        font-family: "Baloo 2", system-ui, sans-serif;
+        font-weight: 800;
+        font-size: 25px;
+        letter-spacing: -0.025em;
+        color: var(--pl-ink);
+        text-decoration: none;
+        line-height: 1;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .glass-links {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .glass-links a {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        padding: 8px 15px;
+        border-radius: 999px;
+        font-size: 13.5px;
+        font-weight: 500;
+        color: var(--pl-ink-muted);
+        text-decoration: none;
+        white-space: nowrap;
+        transition:
+          color 0.25s var(--pl-ease),
+          background-color 0.25s var(--pl-ease);
+      }
+
+      .glass-links a:hover {
+        color: var(--pl-ink);
+        background: rgba(255, 255, 255, 0.65);
+      }
+
+      .glass-links a.is-current {
+        color: var(--pl-ink);
+        background: rgba(255, 255, 255, 0.92);
+        box-shadow: 0 2px 10px rgba(62, 42, 30, 0.08);
+      }
+
+      .glass-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 20px;
+        border-radius: 999px;
+        background: var(--pl-ink);
+        color: #fffdf9;
+        font-size: 13.5px;
+        font-weight: 600;
+        text-decoration: none;
+        white-space: nowrap;
+        box-shadow: 0 8px 20px rgba(36, 24, 18, 0.18);
+        transition:
+          transform 0.3s var(--pl-ease),
+          background-color 0.3s var(--pl-ease),
+          box-shadow 0.3s var(--pl-ease);
+      }
+
+      .glass-cta:hover {
+        transform: translateY(-1px);
+        background: #3a261c;
+        box-shadow: 0 12px 24px rgba(36, 24, 18, 0.24);
+      }
+
+      .glass-cta svg {
+        width: 15px;
+        height: 15px;
+        transition: transform 0.3s var(--pl-ease);
+      }
+
+      .glass-cta:hover svg {
+        transform: translateX(3px);
+      }
+
+      .glass-burger {
+        display: none;
+        width: 42px;
+        height: 42px;
+        border-radius: 999px;
+        border: 1px solid rgba(36, 24, 18, 0.08);
+        background: rgba(255, 255, 255, 0.72);
+        cursor: pointer;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 5px;
+        padding: 0;
+        transition: background-color 0.25s ease;
+      }
+
+      .glass-burger span {
+        display: block;
+        width: 18px;
+        height: 2px;
+        border-radius: 2px;
+        background: var(--pl-ink);
+        transition:
+          transform 0.35s var(--pl-ease),
+          opacity 0.25s ease;
+      }
+
+      .glass-burger.is-open span:first-child {
+        transform: translateY(3.5px) rotate(45deg);
+      }
+
+      .glass-burger.is-open span:last-child {
+        transform: translateY(-3.5px) rotate(-45deg);
+      }
+
+      .glass-mobile-menu {
+        position: fixed;
+        top: 88px;
+        left: 20px;
+        right: 20px;
+        z-index: 59;
+        padding: 18px;
+        border-radius: 26px;
+        background: rgba(255, 255, 255, 0.84);
+        backdrop-filter: blur(26px) saturate(165%);
+        -webkit-backdrop-filter: blur(26px) saturate(165%);
+        border: 1px solid rgba(255, 255, 255, 0.9);
+        box-shadow: 0 24px 60px rgba(45, 29, 20, 0.16);
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-12px) scale(0.98);
+        transition:
+          opacity 0.32s var(--pl-ease),
+          transform 0.38s var(--pl-ease);
+      }
+
+      .glass-mobile-menu.is-open {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0) scale(1);
+      }
+
+      .glass-mobile-menu a {
+        padding: 12px 16px;
+        border-radius: 16px;
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--pl-ink);
+        text-decoration: none;
+        transition:
+          background-color 0.2s ease,
+          transform 0.3s var(--pl-ease),
+          opacity 0.3s var(--pl-ease);
+      }
+
+      .glass-mobile-menu a:hover {
+        background: rgba(244, 239, 232, 0.9);
+      }
+
+      .glass-mobile-menu .mobile-cta {
+        margin-top: 8px;
+        justify-content: center;
+        text-align: center;
+        background: var(--pl-ink);
+        color: #fffdf9;
+        font-weight: 600;
+        border-radius: 999px;
+      }
+
+      /* Shared Section Structure */
+      .pl-main {
+        position: relative;
+        background: var(--pl-bg);
+        color: var(--pl-ink);
+        overflow-x: clip;
+      }
+
+      .pl-section {
+        position: relative;
+        padding: clamp(72px, 8.5vw, 128px) clamp(20px, 5vw, 56px);
+      }
+
+      .pl-container {
+        width: 100%;
+        max-width: 1240px;
+        margin: 0 auto;
+      }
+
+      .pl-section-head {
+        max-width: 660px;
+        margin: 0 auto clamp(42px, 5vw, 68px);
+        text-align: center;
+      }
+
+      .pl-section-head--left {
+        margin-left: 0;
+        margin-right: 0;
+        text-align: left;
+      }
+
+      .pl-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 12.5px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--pl-ink-subtle);
+        margin-bottom: 14px;
+      }
+
+      .pl-eyebrow::before {
+        content: "";
+        display: inline-block;
+        width: 24px;
+        height: 1.5px;
+        background: currentColor;
+        opacity: 0.55;
+      }
+
+      .pl-title {
+        margin: 0;
+        font-size: clamp(32px, 4.4vw, 54px);
+        font-weight: 700;
+        line-height: 1.08;
+        letter-spacing: -0.03em;
+        color: var(--pl-ink);
+      }
+
+      .pl-subtitle {
+        margin: 18px 0 0;
+        font-size: clamp(15px, 1.3vw, 17.5px);
+        line-height: 1.65;
+        font-weight: 400;
+        color: var(--pl-ink-muted);
+      }
+
+      /* Scroll Reveal Utility */
+      .pl-reveal {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.85s var(--pl-ease),
+          transform 0.9s var(--pl-ease);
+        transition-delay: var(--reveal-delay, 0ms);
+      }
+
+      .pl-reveal.is-in {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Buttons */
+      .pl-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 13px 26px;
+        border-radius: 999px;
+        border: 1px solid transparent;
+        font-family: "Poppins", system-ui, sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+        text-decoration: none;
+        cursor: pointer;
+        transition:
+          transform 0.35s var(--pl-ease),
+          background-color 0.35s var(--pl-ease),
+          color 0.35s var(--pl-ease),
+          box-shadow 0.35s var(--pl-ease),
+          border-color 0.35s var(--pl-ease);
+      }
+
+      .pl-btn svg {
+        width: 16px;
+        height: 16px;
+        transition: transform 0.35s var(--pl-ease);
+      }
+
+      .pl-btn:hover svg {
+        transform: translateX(3px);
+      }
+
+      .pl-btn--primary {
+        background: var(--pl-ink);
+        color: #fffdf9;
+        box-shadow: 0 12px 26px rgba(36, 24, 18, 0.18);
+      }
+
+      .pl-btn--primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 18px 32px rgba(36, 24, 18, 0.24);
+      }
+
+      .pl-btn--soft {
+        background: rgba(255, 255, 255, 0.72);
+        color: var(--pl-ink);
+        border-color: rgba(255, 255, 255, 0.85);
+        box-shadow: 0 8px 20px rgba(80, 56, 40, 0.08);
+      }
+
+      .pl-btn--soft:hover {
+        background: #ffffff;
+        transform: translateY(-2px);
+        box-shadow: 0 14px 28px rgba(80, 56, 40, 0.12);
+      }
+
+      /* =====================================================================
+         SECTION: PRODUCT SHOWCASE
+         ===================================================================== */
+      .pl-products {
+        background: linear-gradient(180deg, #faf7f3 0%, #f4eee7 100%);
+      }
+
+      .pl-products-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 28px;
+      }
+
+      .product-card {
+        --card-glow: rgba(169, 152, 134, 0.18);
+        --card-hover-bg: #ebe1d7;
+        --card-accent: #6d4330;
+        position: relative;
+        border-radius: 28px;
+        padding: 34px 28px 30px;
+        background: var(--pl-surface);
+        border: 1px solid var(--pl-border);
+        box-shadow: var(--pl-neu-out);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        overflow: hidden;
+        transform-style: preserve-3d;
+        transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg))
+          translateY(var(--lift, 0px));
+        transition:
+          transform 0.45s var(--pl-ease),
+          box-shadow 0.45s var(--pl-ease),
+          background-color 0.55s var(--pl-ease);
+        will-change: transform;
+      }
+
+      .product-card[data-flavor="chocolate"] {
+        --card-hover-bg: #e7d8ce;
+        --card-glow: rgba(111, 70, 51, 0.24);
+        --card-accent: #5e3826;
+      }
+
+      .product-card[data-flavor="strawberry"] {
+        --card-hover-bg: #f8dfe6;
+        --card-glow: rgba(214, 90, 118, 0.22);
+        --card-accent: #bd4460;
+      }
+
+      .product-card[data-flavor="cookies"] {
+        --card-hover-bg: #eae2d6;
+        --card-glow: rgba(74, 58, 48, 0.18);
+        --card-accent: #332923;
+      }
+
+      .product-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        background: radial-gradient(
+          circle at 50% 34%,
+          var(--card-glow) 0%,
+          rgba(255, 255, 255, 0) 68%
+        );
+        opacity: 0;
+        transition: opacity 0.55s var(--pl-ease);
+        pointer-events: none;
+      }
+
+      .product-card:hover {
+        --lift: -8px;
+        background: var(--card-hover-bg);
+        box-shadow:
+          0 28px 58px rgba(84, 58, 42, 0.14),
+          0 6px 16px rgba(84, 58, 42, 0.06),
+          inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      }
+
+      .product-card:hover::before {
+        opacity: 1;
+      }
+
+      .product-card-media {
+        position: relative;
+        width: 100%;
+        height: 318px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 18px;
+        z-index: 1;
+      }
+
+      .product-card-floor {
+        position: absolute;
+        bottom: 14px;
+        left: 50%;
+        width: 132px;
+        height: 18px;
+        transform: translateX(-50%);
+        border-radius: 50%;
+        background: radial-gradient(closest-side, rgba(46, 30, 20, 0.24), transparent);
+        filter: blur(6px);
+        transition:
+          transform 0.55s var(--pl-ease),
+          opacity 0.55s var(--pl-ease);
+        pointer-events: none;
+      }
+
+      .product-card:hover .product-card-floor {
+        transform: translateX(-50%) scale(0.88);
+        opacity: 0.72;
+      }
+
+      /* Floating subtle accent ingredient inside card on hover */
+      .product-card-accent {
+        position: absolute;
+        pointer-events: none;
+        opacity: 0.55;
+        transition:
+          transform 0.65s var(--pl-ease),
+          opacity 0.5s var(--pl-ease);
+      }
+
+      .product-card-accent--a {
+        width: 68px;
+        top: 38px;
+        left: 16px;
+        transform: translateY(8px) rotate(-12deg) scale(0.92);
+      }
+
+      .product-card-accent--b {
+        width: 62px;
+        bottom: 48px;
+        right: 14px;
+        transform: translateY(10px) rotate(14deg) scale(0.92);
+      }
+
+      .product-card:hover .product-card-accent--a {
+        opacity: 0.96;
+        transform: translateY(-6px) rotate(-4deg) scale(1.04);
+      }
+
+      .product-card:hover .product-card-accent--b {
+        opacity: 0.96;
+        transform: translateY(-8px) rotate(6deg) scale(1.05);
+      }
+
+      .product-card-can {
+        position: relative;
+        height: 288px;
+        width: auto;
+        max-width: 100%;
+        object-fit: contain;
+        transition: transform 0.6s var(--pl-ease);
+        filter: drop-shadow(0 18px 26px rgba(48, 30, 20, 0.16));
+      }
+
+      .product-card:hover .product-card-can {
+        transform: translateY(-10px) scale(1.045);
+      }
+
+      .product-card-tag {
+        position: relative;
+        z-index: 1;
+        display: inline-block;
+        padding: 5px 13px;
+        border-radius: 999px;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+        color: var(--card-accent);
+        background: rgba(255, 255, 255, 0.68);
+        border: 1px solid rgba(255, 255, 255, 0.85);
+        margin-bottom: 12px;
+      }
+
+      .product-card-name {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        font-size: 24px;
+        font-weight: 700;
+        letter-spacing: -0.025em;
+        color: var(--pl-ink);
+      }
+
+      .product-card-desc {
+        position: relative;
+        z-index: 1;
+        margin: 10px 0 24px;
+        font-size: 14.5px;
+        line-height: 1.6;
+        color: var(--pl-ink-muted);
+        max-width: 280px;
+        flex-grow: 1;
+      }
+
+      .product-card-btn {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        max-width: 220px;
+        background: rgba(255, 255, 255, 0.82);
+        color: var(--pl-ink);
+        border: 1px solid rgba(255, 255, 255, 0.9);
+        box-shadow: 0 8px 20px rgba(72, 50, 36, 0.08);
+      }
+
+      .product-card:hover .product-card-btn {
+        background: var(--card-accent);
+        color: #fffdf9;
+        border-color: transparent;
+        box-shadow: 0 14px 28px rgba(48, 30, 20, 0.18);
+      }
+
+      /* =====================================================================
+         SECTION: INTERACTIVE FLAVOR EXPERIENCE
+         ===================================================================== */
+      .pl-flavor-section {
+        background: var(--pl-bg);
+        padding-top: clamp(48px, 6vw, 88px);
+        padding-bottom: clamp(64px, 7.5vw, 112px);
+      }
+
+      .flavor-stage {
+        --fl-bg-a: #f3bcc9;
+        --fl-bg-b: #e28298;
+        --fl-blob-1: rgba(255, 224, 232, 0.65);
+        --fl-blob-2: rgba(196, 68, 98, 0.32);
+        --fl-ink: #ffffff;
+        --fl-muted: rgba(255, 255, 255, 0.88);
+        --fl-pill-bg: rgba(255, 255, 255, 0.22);
+        --fl-card-bg: rgba(255, 255, 255, 0.18);
+        position: relative;
+        border-radius: 36px;
+        padding: clamp(32px, 5vw, 64px);
+        overflow: hidden;
+        color: var(--fl-ink);
+        background: linear-gradient(135deg, var(--fl-bg-a) 0%, var(--fl-bg-b) 100%);
+        box-shadow: 0 32px 72px rgba(68, 42, 30, 0.16);
+        transition: background 0.8s var(--pl-ease), box-shadow 0.8s var(--pl-ease);
+      }
+
+      .flavor-stage[data-active="cookies"] {
+        --fl-bg-a: #d3c6b6;
+        --fl-bg-b: #a89987;
+        --fl-blob-1: rgba(255, 250, 242, 0.55);
+        --fl-blob-2: rgba(62, 46, 38, 0.22);
+      }
+
+      .flavor-stage[data-active="chocolate"] {
+        --fl-bg-a: #a97a62;
+        --fl-bg-b: #6e4532;
+        --fl-blob-1: rgba(240, 206, 184, 0.36);
+        --fl-blob-2: rgba(44, 22, 14, 0.38);
+      }
+
+      /* Smooth Cross-fading Layer for Gradient Palette */
+      .flavor-bg-layer {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 0.85s var(--pl-ease);
+      }
+
+      .flavor-bg-layer.is-active {
+        opacity: 1;
+      }
+
+      .flavor-bg-layer--strawberry {
+        background: linear-gradient(135deg, #f1adbe 0%, #dc7990 100%);
+      }
+
+      .flavor-bg-layer--cookies {
+        background: linear-gradient(135deg, #cfc2b1 0%, #a59481 100%);
+      }
+
+      .flavor-bg-layer--chocolate {
+        background: linear-gradient(135deg, #a6765e 0%, #683f2d 100%);
+      }
+
+      /* Liquid-inspired Ambient Blobs */
+      .pl-blob {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(42px);
+        pointer-events: none;
+        transition: background 0.8s var(--pl-ease);
+        will-change: transform;
+      }
+
+      .pl-blob--1 {
+        width: 460px;
+        height: 460px;
+        top: -120px;
+        left: -90px;
+        background: var(--fl-blob-1);
+        animation: blobDriftA 13s ease-in-out infinite alternate;
+      }
+
+      .pl-blob--2 {
+        width: 420px;
+        height: 420px;
+        bottom: -140px;
+        right: -80px;
+        background: var(--fl-blob-2);
+        animation: blobDriftB 15s ease-in-out infinite alternate;
+      }
+
+      .pl-blob--3 {
+        width: 260px;
+        height: 260px;
+        top: 38%;
+        left: 34%;
+        background: rgba(255, 255, 255, 0.24);
+        animation: blobDriftA 11s ease-in-out infinite alternate-reverse;
+      }
+
+      @keyframes blobDriftA {
+        from {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        to {
+          transform: translate3d(38px, 28px, 0) scale(1.12);
+        }
+      }
+
+      @keyframes blobDriftB {
+        from {
+          transform: translate3d(0, 0, 0) scale(1.06);
+        }
+        to {
+          transform: translate3d(-44px, -24px, 0) scale(0.94);
+        }
+      }
+
+      .flavor-stage-top {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: clamp(28px, 4vw, 48px);
+      }
+
+      .flavor-stage-top .pl-eyebrow {
+        color: rgba(255, 255, 255, 0.82);
+        margin-bottom: 10px;
+      }
+
+      .flavor-stage-top .pl-title {
+        color: #ffffff;
+        text-shadow: 0 2px 16px rgba(48, 28, 18, 0.14);
+      }
+
+      /* Segmented Gliding Selector */
+      .flavor-switcher {
+        position: relative;
+        display: inline-flex;
+        padding: 6px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 255, 255, 0.34);
+        max-width: 100%;
+      }
+
+      .flavor-switcher-pill {
+        position: absolute;
+        top: 6px;
+        bottom: 6px;
+        left: 6px;
+        width: 0;
+        border-radius: 999px;
+        background: #ffffff;
+        box-shadow: 0 8px 20px rgba(46, 26, 18, 0.14);
+        transition:
+          transform 0.55s var(--pl-ease),
+          width 0.55s var(--pl-ease);
+      }
+
+      .flavor-tab {
+        position: relative;
+        z-index: 1;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 999px;
+        background: transparent;
+        color: rgba(255, 255, 255, 0.92);
+        font-family: "Poppins", system-ui, sans-serif;
+        font-size: 13.5px;
+        font-weight: 600;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: color 0.35s var(--pl-ease);
+      }
+
+      .flavor-tab[aria-selected="true"] {
+        color: var(--pl-ink);
+      }
+
+      /* Interactive Split Layout */
+      .flavor-grid {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+        align-items: center;
+        gap: clamp(28px, 5vw, 68px);
+      }
+
+      .flavor-visual {
+        position: relative;
+        min-height: 410px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .flavor-ring {
+        position: absolute;
+        width: 340px;
+        height: 340px;
+        border-radius: 50%;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        background: radial-gradient(
+          circle,
+          rgba(255, 255, 255, 0.22) 0%,
+          rgba(255, 255, 255, 0.04) 68%,
+          transparent 72%
+        );
+        pointer-events: none;
+      }
+
+      .flavor-floor {
+        position: absolute;
+        bottom: 18px;
+        left: 50%;
+        width: 170px;
+        height: 22px;
+        transform: translateX(-50%);
+        border-radius: 50%;
+        background: radial-gradient(closest-side, rgba(42, 24, 16, 0.34), transparent);
+        filter: blur(7px);
+        pointer-events: none;
+      }
+
+      .pl-stage-can-wrap {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: gentleFloat 5.5s ease-in-out infinite;
+      }
+
+      @keyframes gentleFloat {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+
+      .flavor-can {
+        height: clamp(320px, 34vw, 396px);
+        width: auto;
+        object-fit: contain;
+        filter: drop-shadow(0 28px 36px rgba(38, 22, 14, 0.28));
+        transition:
+          opacity 0.35s var(--pl-ease),
+          transform 0.55s var(--pl-ease);
+      }
+
+      .flavor-can.is-swapping {
+        opacity: 0;
+        transform: translateY(18px) scale(0.94);
+      }
+
+      .flavor-prop {
+        position: absolute;
+        z-index: 1;
+        pointer-events: none;
+        transition:
+          opacity 0.4s var(--pl-ease),
+          transform 0.65s var(--pl-ease);
+      }
+
+      .flavor-prop--1 {
+        width: 96px;
+        height: 96px;
+        top: 28px;
+        left: 8%;
+      }
+
+      .flavor-prop--2 {
+        width: 104px;
+        height: 104px;
+        bottom: 42px;
+        right: 6%;
+      }
+
+      .flavor-prop--3 {
+        width: 72px;
+        height: 72px;
+        top: 52%;
+        left: 2%;
+      }
+
+      .flavor-prop.is-swapping {
+        opacity: 0;
+        transform: scale(0.8) translateY(14px);
+      }
+
+      .flavor-info {
+        position: relative;
+        padding: clamp(26px, 3.2vw, 38px);
+        border-radius: 28px;
+        background: rgba(255, 255, 255, 0.16);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid rgba(255, 255, 255, 0.28);
+        transition:
+          opacity 0.32s var(--pl-ease),
+          transform 0.48s var(--pl-ease);
+      }
+
+      .flavor-info.is-swapping {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+
+      .flavor-info-tag {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.88);
+        margin-bottom: 10px;
+      }
+
+      .flavor-info-title {
+        margin: 0;
+        font-size: clamp(28px, 3.3vw, 42px);
+        font-weight: 700;
+        line-height: 1.1;
+        letter-spacing: -0.025em;
+        color: #ffffff;
+      }
+
+      .flavor-info-desc {
+        margin: 16px 0 26px;
+        font-size: 15.5px;
+        line-height: 1.68;
+        color: rgba(255, 255, 255, 0.92);
+      }
+
+      .flavor-notes {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        margin-bottom: 28px;
+      }
+
+      .flavor-note {
+        padding: 14px 16px;
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.16);
+        border: 1px solid rgba(255, 255, 255, 0.22);
+      }
+
+      .flavor-note-label {
+        display: block;
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.76);
+        margin-bottom: 4px;
+      }
+
+      .flavor-note-val {
+        display: block;
+        font-size: 13.5px;
+        font-weight: 600;
+        color: #ffffff;
+      }
+
+      .flavor-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .flavor-actions .pl-btn--primary {
+        background: #ffffff;
+        color: var(--pl-ink);
+        box-shadow: 0 12px 28px rgba(42, 24, 16, 0.16);
+      }
+
+      .flavor-actions .pl-btn--primary:hover {
+        background: #fffaf5;
+      }
+
+      .flavor-actions .pl-btn--ghost {
+        background: rgba(255, 255, 255, 0.18);
+        color: #ffffff;
+        border-color: rgba(255, 255, 255, 0.36);
+      }
+
+      .flavor-actions .pl-btn--ghost:hover {
+        background: rgba(255, 255, 255, 0.28);
+        transform: translateY(-2px);
+      }
+
+      /* =====================================================================
+         SECTION: BRAND STORY ("More Than Just A Protein Drink.")
+         ===================================================================== */
+      .pl-story {
+        background: linear-gradient(180deg, #f7f3ee 0%, #f2ece4 100%);
+      }
+
+      .story-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+        align-items: center;
+        gap: clamp(40px, 6vw, 84px);
+      }
+
+      .story-copy p {
+        margin: 18px 0 0;
+        font-size: 15.5px;
+        line-height: 1.72;
+        color: var(--pl-ink-muted);
+      }
+
+      .story-pillars {
+        margin-top: 34px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .story-pillar {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 18px 20px;
+        border-radius: 22px;
+        background: var(--pl-surface);
+        border: 1px solid var(--pl-border);
+        box-shadow: var(--pl-neu-out-sm);
+        transition: transform 0.4s var(--pl-ease);
+      }
+
+      .story-pillar:hover {
+        transform: translateX(6px);
+      }
+
+      .story-pillar-num {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--pl-choc);
+        width: 34px;
+        height: 34px;
+        border-radius: 12px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--pl-surface-soft);
+        box-shadow: var(--pl-neu-in);
+        flex-shrink: 0;
+      }
+
+      .story-pillar h3 {
+        margin: 0 0 3px;
+        font-size: 15.5px;
+        font-weight: 600;
+        color: var(--pl-ink);
+      }
+
+      .story-pillar p {
+        margin: 0;
+        font-size: 13.5px;
+        line-height: 1.55;
+        color: var(--pl-ink-muted);
+      }
+
+      /* Sculptural Neumorphic Trio Visual */
+      .story-visual {
+        position: relative;
+        aspect-ratio: 1 / 0.94;
+        border-radius: 34px;
+        background: linear-gradient(145deg, #f9f5f0 0%, #ebe2d8 100%);
+        border: 1px solid rgba(255, 255, 255, 0.85);
+        box-shadow: var(--pl-neu-out);
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .story-visual-halo {
+        position: absolute;
+        width: 78%;
+        height: 78%;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(232, 146, 163, 0.22) 0%,
+          rgba(194, 181, 165, 0.22) 45%,
+          rgba(155, 112, 90, 0.16) 75%,
+          transparent 82%
+        );
+        filter: blur(26px);
+        pointer-events: none;
+      }
+
+      .story-can {
+        position: absolute;
+        width: 34%;
+        max-width: 196px;
+        height: auto;
+        object-fit: contain;
+        filter: drop-shadow(0 26px 32px rgba(46, 28, 18, 0.2));
+        will-change: transform;
+      }
+
+      .story-can--left {
+        left: 9%;
+        bottom: 12%;
+        z-index: 1;
+        transform: rotate(-10deg);
+      }
+
+      .story-can--center {
+        left: 50%;
+        bottom: 15%;
+        width: 38%;
+        max-width: 218px;
+        z-index: 3;
+        transform: translateX(-50%);
+      }
+
+      .story-can--right {
+        right: 9%;
+        bottom: 12%;
+        z-index: 2;
+        transform: rotate(10deg);
+      }
+
+      .story-badge {
+        position: absolute;
+        top: 22px;
+        right: 22px;
+        z-index: 4;
+        padding: 10px 16px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.78);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border: 1px solid rgba(255, 255, 255, 0.9);
+        box-shadow: 0 10px 24px rgba(58, 40, 28, 0.08);
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        color: var(--pl-ink);
+      }
+
+      /* =====================================================================
+         SECTION: WHY PRO LIFE
+         ===================================================================== */
+      .pl-why {
+        background: #f7f3ee;
+      }
+
+      .why-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 22px;
+      }
+
+      .why-card {
+        padding: 30px 24px;
+        border-radius: 26px;
+        background: var(--pl-surface);
+        border: 1px solid var(--pl-border);
+        box-shadow: var(--pl-neu-out-sm);
+        transition:
+          transform 0.45s var(--pl-ease),
+          box-shadow 0.45s var(--pl-ease),
+          background-color 0.45s var(--pl-ease);
+      }
+
+      .why-card:hover {
+        transform: translateY(-7px);
+        background: #faf7f3;
+        box-shadow:
+          18px 22px 42px rgba(160, 142, 124, 0.28),
+          -12px -12px 28px rgba(255, 255, 255, 0.95);
+      }
+
+      .why-icon {
+        width: 52px;
+        height: 52px;
+        border-radius: 18px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 22px;
+        color: var(--pl-choc);
+        background: var(--pl-surface-soft);
+        box-shadow: var(--pl-neu-in);
+        transition:
+          transform 0.45s var(--pl-ease),
+          color 0.35s var(--pl-ease);
+      }
+
+      .why-card:hover .why-icon {
+        transform: scale(1.06) rotate(-3deg);
+        color: var(--pl-straw);
+      }
+
+      .why-icon svg {
+        width: 24px;
+        height: 24px;
+      }
+
+      .why-card h3 {
+        margin: 0 0 10px;
+        font-size: 17.5px;
+        font-weight: 600;
+        letter-spacing: -0.015em;
+        color: var(--pl-ink);
+      }
+
+      .why-card p {
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.62;
+        color: var(--pl-ink-muted);
+      }
+
+      /* =====================================================================
+         SECTION: PRE-FOOTER CTA
+         ===================================================================== */
+      .pl-cta-section {
+        padding-top: 24px;
+        padding-bottom: clamp(56px, 7vw, 96px);
+        background: #f7f3ee;
+      }
+
+      .cta-banner {
+        position: relative;
+        border-radius: 36px;
+        padding: clamp(54px, 7vw, 92px) clamp(24px, 5vw, 64px);
+        background: linear-gradient(125deg, #2b1d17 0%, #523428 48%, #7a424c 100%);
+        color: #fffdf9;
+        text-align: center;
+        overflow: hidden;
+        box-shadow: 0 32px 68px rgba(48, 28, 20, 0.22);
+      }
+
+      .cta-banner::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(circle at 16% 24%, rgba(232, 146, 163, 0.34) 0%, transparent 45%),
+          radial-gradient(circle at 86% 76%, rgba(194, 181, 165, 0.28) 0%, transparent 45%);
+        pointer-events: none;
+      }
+
+      .cta-peek {
+        position: absolute;
+        width: 150px;
+        height: auto;
+        opacity: 0.92;
+        pointer-events: none;
+        filter: drop-shadow(0 24px 36px rgba(18, 10, 6, 0.45));
+        will-change: transform;
+      }
+
+      .cta-peek--left {
+        left: clamp(-24px, 3vw, 48px);
+        bottom: -48px;
+        transform: rotate(14deg);
+      }
+
+      .cta-peek--right {
+        right: clamp(-24px, 3vw, 48px);
+        bottom: -48px;
+        transform: rotate(-14deg);
+      }
+
+      .cta-content {
+        position: relative;
+        z-index: 2;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .cta-content .pl-eyebrow {
+        color: rgba(255, 253, 249, 0.72);
+      }
+
+      .cta-content .pl-title {
+        color: #fffdf9;
+      }
+
+      .cta-content .pl-subtitle {
+        color: rgba(255, 253, 249, 0.8);
+        margin-bottom: 32px;
+      }
+
+      .cta-content .pl-btn--primary {
+        background: #fffdf9;
+        color: var(--pl-ink);
+        padding: 15px 32px;
+        font-size: 14.5px;
+      }
+
+      .cta-content .pl-btn--primary:hover {
+        background: #f5ece3;
+      }
+
+      /* =====================================================================
+         FOOTER
+         ===================================================================== */
+      .pl-footer {
+        background: #efe8df;
+        border-top: 1px solid var(--pl-border-dark);
+        padding: clamp(54px, 6vw, 80px) clamp(20px, 5vw, 56px) 32px;
+        color: var(--pl-ink);
+      }
+
+      .footer-grid {
+        max-width: 1240px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr));
+        gap: clamp(32px, 4vw, 56px);
+        padding-bottom: 44px;
+        border-bottom: 1px solid rgba(36, 24, 18, 0.08);
+      }
+
+      .footer-brand {
+        font-family: "Baloo 2", system-ui, sans-serif;
+        font-weight: 800;
+        font-size: 30px;
+        letter-spacing: -0.025em;
+        color: var(--pl-ink);
+        line-height: 1;
+        margin: 0 0 10px;
+      }
+
+      .footer-brand-sub {
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--pl-ink-subtle);
+        margin-bottom: 16px;
+        display: block;
+      }
+
+      .footer-desc {
+        margin: 0;
+        max-width: 310px;
+        font-size: 14px;
+        line-height: 1.65;
+        color: var(--pl-ink-muted);
+      }
+
+      .footer-col h4 {
+        margin: 0 0 16px;
+        font-size: 12.5px;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--pl-ink);
+      }
+
+      .footer-links {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .footer-links a,
+      .footer-contact-item {
+        font-size: 14px;
+        color: var(--pl-ink-muted);
+        text-decoration: none;
+        transition: color 0.2s ease, transform 0.2s ease;
+        display: inline-block;
+      }
+
+      .footer-links a:hover {
+        color: var(--pl-ink);
+        transform: translateX(3px);
+      }
+
+      .footer-socials {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 20px;
+      }
+
+      .footer-social {
+        width: 40px;
+        height: 40px;
+        border-radius: 14px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--pl-ink);
+        background: var(--pl-surface-soft);
+        box-shadow: var(--pl-neu-out-sm);
+        transition:
+          transform 0.3s var(--pl-ease),
+          background-color 0.3s var(--pl-ease),
+          color 0.3s var(--pl-ease);
+      }
+
+      .footer-social:hover {
+        transform: translateY(-3px);
+        background: var(--pl-ink);
+        color: #fffdf9;
+      }
+
+      .footer-social svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      .footer-bottom {
+        max-width: 1240px;
+        margin: 26px auto 0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 13px;
+        color: var(--pl-ink-subtle);
+      }
+
+      .footer-credit {
+        max-width: 1240px;
+        margin: 22px auto 0;
+        padding: 20px 24px;
+        border-radius: 22px;
+        background: var(--pl-surface-soft);
+        border: 1px solid rgba(255, 255, 255, 0.85);
+        box-shadow: var(--pl-neu-out-sm);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .footer-credit-label {
+        font-size: 13.5px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--pl-ink);
+      }
+
+      .footer-credit-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .footer-credit-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 18px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        color: var(--pl-ink);
+        background: var(--pl-surface);
+        border: 1px solid rgba(255, 255, 255, 0.9);
+        box-shadow: 0 6px 16px rgba(68, 48, 36, 0.08);
+        transition:
+          transform 0.3s var(--pl-ease),
+          background-color 0.3s var(--pl-ease),
+          color 0.3s var(--pl-ease),
+          box-shadow 0.3s var(--pl-ease);
+      }
+
+      .footer-credit-btn svg {
+        width: 15px;
+        height: 15px;
+        flex-shrink: 0;
+      }
+
+      .footer-credit-btn:hover {
+        transform: translateY(-2px);
+        background: var(--pl-ink);
+        color: #fffdf9;
+        border-color: transparent;
+        box-shadow: 0 12px 24px rgba(36, 24, 18, 0.18);
+      }
+
+      .footer-credit-btn--call {
+        background: var(--pl-ink);
+        color: #fffdf9;
+        border-color: transparent;
+      }
+
+      .footer-credit-btn--call:hover {
+        background: var(--pl-choc);
+      }
+
+      /* =====================================================================
+         RESPONSIVE BREAKPOINTS (BELOW HERO)
+         ===================================================================== */
+      @media (max-width: 1060px) {
+        .why-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .footer-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 920px) {
+        .glass-links,
+        .glass-cta--desktop {
+          display: none;
+        }
+        .glass-burger {
+          display: inline-flex;
+        }
+        .glass-nav {
+          height: 56px;
+          padding: 0 10px 0 22px;
+        }
+        .flavor-grid,
+        .story-grid {
+          grid-template-columns: 1fr;
+        }
+        .flavor-visual {
+          min-height: 360px;
+        }
+        .cta-peek {
+          width: 112px;
+          opacity: 0.45;
+        }
+        .story-visual {
+          max-width: 520px;
+          width: 100%;
+          margin: 0 auto;
+        }
+      }
+
+      @media (max-width: 760px) {
+        .pl-products-grid {
+          display: flex;
+          overflow-x: auto;
+          scroll-snap-type: x mandatory;
+          gap: 18px;
+          padding: 8px 4px 24px;
+          margin: 0 -4px;
+          scrollbar-width: none;
+        }
+        .pl-products-grid::-webkit-scrollbar {
+          display: none;
+        }
+        .product-card {
+          flex: 0 0 82%;
+          max-width: 340px;
+          scroll-snap-align: center;
+          padding: 28px 22px 26px;
+        }
+        .flavor-stage {
+          border-radius: 28px;
+          padding: 26px 20px;
+        }
+        .flavor-switcher {
+          width: 100%;
+          justify-content: space-between;
+        }
+        .flavor-tab {
+          flex: 1;
+          padding: 9px 8px;
+          font-size: 12px;
+          text-align: center;
+        }
+        .flavor-notes {
+          grid-template-columns: 1fr;
+        }
+        .flavor-prop--1,
+        .flavor-prop--2,
+        .flavor-prop--3 {
+          width: 72px;
+          height: 72px;
+        }
+        .why-grid {
+          grid-template-columns: 1fr;
+        }
+        .cta-peek {
+          display: none;
+        }
+        .footer-grid {
+          grid-template-columns: 1fr;
+          gap: 28px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ===================================================================
+         SECTION 1: EXISTING HERO SECTION (PRESERVED 100% PIXEL-PERFECT)
+         =================================================================== -->
+    <section id="home" class="hero-section">
+      <main class="stage" id="stage" aria-label="Pro Life protein drinks"></main>
+
+      <div class="ui" id="ui">
+        <header class="ui-header">
+          <a href="#home" class="logo reveal-hidden" id="ui-logo">Pro Life</a>
+          <div class="account reveal-hidden" id="ui-account">
+            <a href="#cart" id="ui-cart">Cart</a>
+            <span class="account-sep" aria-hidden="true">|</span>
+            <a href="#register" id="ui-register">Register</a>
+          </div>
+        </header>
+
+        <nav class="tabs reveal-hidden" id="ui-tabs" aria-label="Protein drink flavours">
+          <span class="tab-underline" id="tab-underline" aria-hidden="true"></span>
+        </nav>
+
+        <button
+          type="button"
+          class="arrow-btn arrow-prev reveal-hidden"
+          id="btn-prev"
+          aria-label="Previous flavour"
+        >
+          <svg viewBox="0 0 28 28" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M24 14H4 M12 6l-8 8 8 8" />
+          </svg>
+        </button>
+
+        <a href="#products" class="shop-now reveal-hidden" id="ui-shop">SHOP NOW</a>
+
+        <button
+          type="button"
+          class="arrow-btn arrow-next reveal-hidden"
+          id="btn-next"
+          aria-label="Next flavour"
+        >
+          <svg viewBox="0 0 28 28" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 14h20 M16 6l8 8-8 8" />
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         FLOATING GLASSMORPHIC NAVIGATION (REVEALS ON SCROLL BELOW HERO)
+         =================================================================== -->
+    <div class="glass-nav-wrap" id="glass-nav-wrap" aria-label="Site navigation">
+      <nav class="glass-nav">
+        <a href="#home" class="glass-brand">Pro Life</a>
+        <ul class="glass-links" id="glass-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Our Products</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#why">Why Pro Life?</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#products" class="glass-cta glass-cta--desktop">
+          Explore Products
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 10h12 M11 5l5 5-5 5" />
+          </svg>
+        </a>
+        <button
+          type="button"
+          class="glass-burger"
+          id="glass-burger"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="glass-mobile-menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="glass-mobile-menu" id="glass-mobile-menu" aria-hidden="true">
+      <a href="#home">Home</a>
+      <a href="#products">Our Products</a>
+      <a href="#about">About Us</a>
+      <a href="#why">Why Pro Life?</a>
+      <a href="#contact">Contact</a>
+      <a href="#products" class="mobile-cta">Explore Products</a>
+    </div>
+
+    <!-- ===================================================================
+         MAIN BRAND EXPERIENCE BELOW HERO
+         =================================================================== -->
+    <div class="pl-main">
+      <!-- 2. PRODUCT SHOWCASE -->
+      <section id="products" class="pl-section pl-products">
+        <div class="pl-container">
+          <div class="pl-section-head pl-reveal">
+            <span class="pl-eyebrow">The Collection</span>
+            <h2 class="pl-title">Three Signature Flavors.</h2>
+            <p class="pl-subtitle">
+              Chilled, sleek, and unmistakably bold. Meet the original Pro Life lineup in three
+              distinctive flavor expressions crafted for everyday enjoyment.
+            </p>
+          </div>
+
+          <div class="pl-products-grid">
+            <!-- Card 1: Chocolate -->
+            <article class="product-card pl-reveal" data-flavor="chocolate" style="--reveal-delay: 60ms">
+              <div class="product-card-media">
+                <div class="product-card-floor" aria-hidden="true"></div>
+                <img
+                  src="/assets/ingredients/choc_square.png"
+                  alt=""
+                  class="product-card-accent product-card-accent--a"
+                  loading="lazy"
+                  aria-hidden="true"
+                />
+                <img
+                  src="/assets/ingredients/choc_curl.png"
+                  alt=""
+                  class="product-card-accent product-card-accent--b"
+                  loading="lazy"
+                  aria-hidden="true"
+                />
+                <img
+                  src="/assets/cans/chocolate_can.png"
+                  alt="Pro Life Chocolate Protein Drink can"
+                  class="product-card-can"
+                  loading="lazy"
+                />
+              </div>
+              <span class="product-card-tag">Rich Cocoa</span>
+              <h3 class="product-card-name">Chocolate</h3>
+              <p class="product-card-desc">
+                Smooth, velvety cocoa character balanced with a creamy finish in the signature dark
+                chocolate can.
+              </p>
+              <button type="button" class="pl-btn product-card-btn" data-select-flavor="chocolate">
+                Explore Product
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 10h12 M11 5l5 5-5 5" />
+                </svg>
+              </button>
+            </article>
+
+            <!-- Card 2: Strawberry -->
+            <article class="product-card pl-reveal" data-flavor="strawberry" style="--reveal-delay: 140ms">
+              <div class="product-card-media">
+                <div class="product-card-floor" aria-hidden="true"></div>
+                <div
+                  class="product-card-accent product-card-accent--a"
+                  data-straw-crop="1"
+                  aria-hidden="true"
+                ></div>
+                <div
+                  class="product-card-accent product-card-accent--b"
+                  data-straw-crop="2"
+                  aria-hidden="true"
+                ></div>
+                <img
+                  src="/assets/cans/strawberry_can.png"
+                  alt="Pro Life Strawberry Protein Drink can"
+                  class="product-card-can"
+                  loading="lazy"
+                />
+              </div>
+              <span class="product-card-tag">Bright Berry</span>
+              <h3 class="product-card-name">Strawberry</h3>
+              <p class="product-card-desc">
+                Fresh strawberry character blended with a light, silky creaminess in the signature
+                berry-red can.
+              </p>
+              <button type="button" class="pl-btn product-card-btn" data-select-flavor="strawberry">
+                Explore Product
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 10h12 M11 5l5 5-5 5" />
+                </svg>
+              </button>
+            </article>
+
+            <!-- Card 3: Cookies & Cream -->
+            <article class="product-card pl-reveal" data-flavor="cookies" style="--reveal-delay: 220ms">
+              <div class="product-card-media">
+                <div class="product-card-floor" aria-hidden="true"></div>
+                <img
+                  src="/assets/ingredients/cookie_whole.png"
+                  alt=""
+                  class="product-card-accent product-card-accent--a"
+                  loading="lazy"
+                  aria-hidden="true"
+                />
+                <img
+                  src="/assets/ingredients/cookie_half.png"
+                  alt=""
+                  class="product-card-accent product-card-accent--b"
+                  loading="lazy"
+                  aria-hidden="true"
+                />
+                <img
+                  src="/assets/cans/cookies_can.png"
+                  alt="Pro Life Cookies and Cream Protein Drink can"
+                  class="product-card-can"
+                  loading="lazy"
+                />
+              </div>
+              <span class="product-card-tag">Creamy Classic</span>
+              <h3 class="product-card-name">Cookies &amp; Cream</h3>
+              <p class="product-card-desc">
+                Dark cookie notes folded into smooth cream character inside the signature cream
+                edition can.
+              </p>
+              <button type="button" class="pl-btn product-card-btn" data-select-flavor="cookies">
+                Explore Product
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 10h12 M11 5l5 5-5 5" />
+                </svg>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. INTERACTIVE FLAVOR EXPERIENCE -->
+      <section id="flavors" class="pl-section pl-flavor-section">
+        <div class="pl-container">
+          <div class="flavor-stage pl-reveal" id="flavor-stage" data-active="strawberry">
+            <div class="flavor-bg-layer flavor-bg-layer--strawberry is-active" data-bg="strawberry" aria-hidden="true"></div>
+            <div class="flavor-bg-layer flavor-bg-layer--cookies" data-bg="cookies" aria-hidden="true"></div>
+            <div class="flavor-bg-layer flavor-bg-layer--chocolate" data-bg="chocolate" aria-hidden="true"></div>
+            <div class="pl-blob pl-blob--1" aria-hidden="true"></div>
+            <div class="pl-blob pl-blob--2" aria-hidden="true"></div>
+            <div class="pl-blob pl-blob--3" aria-hidden="true"></div>
+
+            <div class="flavor-stage-top">
+              <div>
+                <span class="pl-eyebrow">Interactive Tasting</span>
+                <h2 class="pl-title">Find Your Perfect Flavor.</h2>
+              </div>
+
+              <div class="flavor-switcher" role="tablist" aria-label="Choose a Pro Life flavor">
+                <span class="flavor-switcher-pill" id="flavor-pill" aria-hidden="true"></span>
+                <button type="button" class="flavor-tab" role="tab" aria-selected="true" data-flavor-tab="strawberry">
+                  Strawberry
+                </button>
+                <button type="button" class="flavor-tab" role="tab" aria-selected="false" data-flavor-tab="cookies">
+                  Cookies &amp; Cream
+                </button>
+                <button type="button" class="flavor-tab" role="tab" aria-selected="false" data-flavor-tab="chocolate">
+                  Chocolate
+                </button>
+              </div>
+            </div>
+
+            <div class="flavor-grid">
+              <div class="flavor-visual">
+                <div class="flavor-ring" aria-hidden="true"></div>
+                <div class="flavor-floor" aria-hidden="true"></div>
+                <div class="flavor-prop flavor-prop--1" id="flavor-prop-1" aria-hidden="true"></div>
+                <div class="flavor-prop flavor-prop--2" id="flavor-prop-2" aria-hidden="true"></div>
+                <div class="flavor-prop flavor-prop--3" id="flavor-prop-3" aria-hidden="true"></div>
+                <div class="pl-stage-can-wrap">
+                  <img
+                    src="/assets/cans/strawberry_can.png"
+                    alt="Pro Life Strawberry Protein Drink can"
+                    class="flavor-can"
+                    id="flavor-can-img"
+                  />
+                </div>
+              </div>
+
+              <div class="flavor-info" id="flavor-info">
+                <span class="flavor-info-tag" id="flavor-tag">Signature Berry</span>
+                <h3 class="flavor-info-title" id="flavor-title">Strawberry</h3>
+                <p class="flavor-info-desc" id="flavor-desc">
+                  Bright strawberry notes meet a smooth, chilled finish. Designed for moments when
+                  you want something refreshing, crisp, and effortlessly uplifting.
+                </p>
+
+                <div class="flavor-notes">
+                  <div class="flavor-note">
+                    <span class="flavor-note-label">Profile</span>
+                    <span class="flavor-note-val" id="flavor-note-profile">Sweet &amp; Bright</span>
+                  </div>
+                  <div class="flavor-note">
+                    <span class="flavor-note-label">Texture</span>
+                    <span class="flavor-note-val" id="flavor-note-texture">Silky Smooth</span>
+                  </div>
+                  <div class="flavor-note">
+                    <span class="flavor-note-label">Best Served</span>
+                    <span class="flavor-note-val" id="flavor-note-serve">Ice Cold</span>
+                  </div>
+                </div>
+
+                <div class="flavor-actions">
+                  <button type="button" class="pl-btn pl-btn--primary" id="flavor-preview-hero">
+                    View in Hero
+                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M10 15V5 M5 10l5-5 5 5" />
+                    </svg>
+                  </button>
+                  <button type="button" class="pl-btn pl-btn--ghost" id="flavor-next-btn">
+                    Next Flavor
+                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M4 10h12 M11 5l5 5-5 5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. BRAND STORY -->
+      <section id="about" class="pl-section pl-story">
+        <div class="pl-container">
+          <div class="story-grid">
+            <div class="story-copy pl-reveal">
+              <div class="pl-section-head pl-section-head--left" style="margin-bottom: 0">
+                <span class="pl-eyebrow">Our Story</span>
+                <h2 class="pl-title">More Than Just A Protein Drink.</h2>
+              </div>
+              <p>
+                Pro Life Beverages was created around a simple belief: everyday refreshment deserves
+                the same care in flavor, presentation, and craft as your favorite café treat.
+              </p>
+              <p>
+                From the condensation-ready matte aluminum can to three timeless, unmistakable
+                flavors, every detail is shaped to feel modern, effortless, and genuinely enjoyable.
+              </p>
+
+              <div class="story-pillars">
+                <div class="story-pillar">
+                  <span class="story-pillar-num">01</span>
+                  <div>
+                    <h3>Flavor First</h3>
+                    <p>Built around beloved classic tastes—Strawberry, Cookies &amp; Cream, and Chocolate.</p>
+                  </div>
+                </div>
+                <div class="story-pillar">
+                  <span class="story-pillar-num">02</span>
+                  <div>
+                    <h3>Tactile Modern Design</h3>
+                    <p>Distinctive color-coded packaging crafted to look crisp on the shelf and in hand.</p>
+                  </div>
+                </div>
+                <div class="story-pillar">
+                  <span class="story-pillar-num">03</span>
+                  <div>
+                    <h3>Made for Everyday Rhythm</h3>
+                    <p>A sleek, grab-and-go beverage format suited for desks, bags, and chilled fridges.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="story-visual pl-reveal" id="story-visual" style="--reveal-delay: 140ms">
+              <div class="story-visual-halo" aria-hidden="true"></div>
+              <span class="story-badge">3 Original Editions</span>
+              <img
+                src="/assets/cans/chocolate_can.png"
+                alt="Pro Life Chocolate Protein Drink can"
+                class="story-can story-can--left"
+                data-parallax="-0.06"
+                loading="lazy"
+              />
+              <img
+                src="/assets/cans/strawberry_can.png"
+                alt="Pro Life Strawberry Protein Drink can"
+                class="story-can story-can--center"
+                data-parallax="0.05"
+                loading="lazy"
+              />
+              <img
+                src="/assets/cans/cookies_can.png"
+                alt="Pro Life Cookies and Cream Protein Drink can"
+                class="story-can story-can--right"
+                data-parallax="-0.04"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. WHY PRO LIFE -->
+      <section id="why" class="pl-section pl-why">
+        <div class="pl-container">
+          <div class="pl-section-head pl-reveal">
+            <span class="pl-eyebrow">Why Pro Life?</span>
+            <h2 class="pl-title">Crafted With Intention.</h2>
+            <p class="pl-subtitle">
+              Every edition focuses on clear identity, refined taste expression, and an uncluttered
+              drinking experience.
+            </p>
+          </div>
+
+          <div class="why-grid">
+            <article class="why-card pl-reveal" style="--reveal-delay: 40ms">
+              <div class="why-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                </svg>
+              </div>
+              <h3>Signature Flavor Focus</h3>
+              <p>
+                Three curated classics instead of clutter—each tuned around a distinct, familiar
+                tasting mood.
+              </p>
+            </article>
+
+            <article class="why-card pl-reveal" style="--reveal-delay: 110ms">
+              <div class="why-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="7" y="2" width="10" height="20" rx="3" />
+                  <path d="M7 7h10 M7 17h10" />
+                </svg>
+              </div>
+              <h3>Sleek Can Format</h3>
+              <p>
+                Slim, chilled aluminum cans with clean visual branding designed for effortless
+                everyday carry.
+              </p>
+            </article>
+
+            <article class="why-card pl-reveal" style="--reveal-delay: 180ms">
+              <div class="why-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4 M12 18v4 M4.93 4.93l2.83 2.83 M16.24 16.24l2.83 2.83 M2 12h4 M18 12h4 M4.93 19.07l2.83-2.83 M16.24 7.76l2.83-2.83" />
+                </svg>
+              </div>
+              <h3>Best Enjoyed Chilled</h3>
+              <p>
+                Crisp, smooth, and refreshing straight from the fridge—shake gently, pop the tab, and
+                enjoy.
+              </p>
+            </article>
+
+            <article class="why-card pl-reveal" style="--reveal-delay: 250ms">
+              <div class="why-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                </svg>
+              </div>
+              <h3>Modern Brand Craft</h3>
+              <p>
+                Thoughtful minimalism across packaging and presentation, built to feel confident and
+                trustworthy.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. PRE-FOOTER CTA -->
+      <section class="pl-section pl-cta-section">
+        <div class="pl-container">
+          <div class="cta-banner pl-reveal">
+            <img
+              src="/assets/cans/strawberry_can.png"
+              alt=""
+              class="cta-peek cta-peek--left"
+              data-parallax="0.06"
+              aria-hidden="true"
+              loading="lazy"
+            />
+            <img
+              src="/assets/cans/cookies_can.png"
+              alt=""
+              class="cta-peek cta-peek--right"
+              data-parallax="-0.06"
+              aria-hidden="true"
+              loading="lazy"
+            />
+            <div class="cta-content">
+              <span class="pl-eyebrow">Pro Life Beverages</span>
+              <h2 class="pl-title">Ready to Discover Your Favorite Flavor?</h2>
+              <p class="pl-subtitle">
+                Explore the original trio of Strawberry, Cookies &amp; Cream, and Chocolate cans.
+              </p>
+              <a href="#products" class="pl-btn pl-btn--primary">
+                Explore Our Products
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 10h12 M11 5l5 5-5 5" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FOOTER & CONTACT -->
+      <footer id="contact" class="pl-footer">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-brand">Pro Life</p>
+            <span class="footer-brand-sub">PRO LIFE BEVERAGES</span>
+            <p class="footer-desc">
+              A contemporary beverage concept showcasing three signature protein drink cans in
+              Strawberry, Cookies &amp; Cream, and Chocolate.
+            </p>
+            <div class="footer-socials" aria-label="Social media links">
+              <a
+                href="https://www.instagram.com/SHAIKH_SALMAN_2012/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social"
+                aria-label="Instagram @SHAIKH_SALMAN_2012"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a href="tel:9112407865" class="footer-social" aria-label="Call 9112407865">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </a>
+              <a href="mailto:salmanailearning07@gmail.com" class="footer-social" aria-label="Email salmanailearning07@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="3" />
+                  <path d="M22 6l-10 7L2 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#products">Our Products</a></li>
+              <li><a href="#flavors">Flavor Experience</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#why">Why Pro Life?</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Flavors</h4>
+            <ul class="footer-links">
+              <li><a href="#flavors" data-footer-flavor="strawberry">Strawberry</a></li>
+              <li><a href="#flavors" data-footer-flavor="cookies">Cookies &amp; Cream</a></li>
+              <li><a href="#flavors" data-footer-flavor="chocolate">Chocolate</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul class="footer-links">
+              <li><a href="tel:9112407865">Call: 9112407865</a></li>
+              <li>
+                <a
+                  href="https://www.instagram.com/SHAIKH_SALMAN_2012/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  @SHAIKH_SALMAN_2012
+                </a>
+              </li>
+              <li><a href="mailto:salmanailearning07@gmail.com">salmanailearning07@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Pro Life Beverages. All rights reserved.</span>
+          <span>Packaging marked Concept Edition.</span>
+        </div>
+
+        <div class="footer-credit" aria-label="Creator credit and contact">
+          <span class="footer-credit-label">Made by Muhammed Salman</span>
+          <div class="footer-credit-actions">
+            <a href="tel:9112407865" class="footer-credit-btn footer-credit-btn--call">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              Call: 9112407865
+            </a>
+            <a
+              href="https://www.instagram.com/SHAIKH_SALMAN_2012/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-credit-btn"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+              </svg>
+              @SHAIKH_SALMAN_2012
+            </a>
+            <a href="mailto:salmanailearning07@gmail.com" class="footer-credit-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="3" />
+                <path d="M22 6l-10 7L2 6" />
+              </svg>
+              salmanailearning07@gmail.com
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        "use strict";
+
+        const PROXY = "https://images.higgs.ai/?default=1&output=webp&w=2048&q=85&url=";
+        const sheetUrl = (orig) => PROXY + encodeURIComponent(orig);
+
+        const SHADOWS = [
+          { cx: 345, cy: 650, w: 170, h: 24 },
+          { cx: 720, cy: 716, w: 280, h: 28 },
+          { cx: 1318, cy: 638, w: 160, h: 22 },
+          { cx: 1045, cy: 760, w: 150, h: 22 },
+        ];
+
+        const STRAWBERRY_SHEET = sheetUrl(
+          "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261117_055135_cbfb5a8d-c52b-4358-a6ee-d941c6c42285.png"
+        );
+
+        const FLAVOURS = [
+          {
+            name: "Strawberry",
+            word: "Strawberry",
+            bg: "#E892A3",
+            can: { src: "/assets/cans/strawberry_can.png", x: 592, y: 96, w: 256, ratio: 1760 / 720 },
+            sheet: STRAWBERRY_SHEET,
+            items: {
+              1: [1190, 216, 561, 653], // whole strawberry
+              2: [257, 1168, 604, 662], // strawberry half
+              3: [1240, 1169, 632, 686], // whole strawberry, tilted
+            },
+            pieces: [
+              { item: 1, x: 372, y: 142, w: 128, rot: 0, mirror: false, layer: "fruit" },
+              { item: 2, x: 960, y: 225, w: 122, rot: 20, mirror: false, layer: "fruit" },
+              { item: 3, x: 290, y: 455, w: 140, rot: -10, mirror: false, layer: "fruit" },
+              { item: 3, x: 1246, y: 432, w: 136, rot: 15, mirror: false, layer: "fruit" },
+              { item: 2, x: 965, y: 558, w: 148, rot: -15, mirror: false, layer: "fruit" },
+              { item: 1, x: -10, y: 555, w: 245, rot: 0, mirror: false, layer: "corner" },
+              { item: 1, x: 1285, y: 35, w: 200, rot: 20, mirror: false, layer: "corner" },
+            ],
+          },
+          {
+            name: "Cookies & Cream",
+            word: "Cookies",
+            bg: "#C2B5A5",
+            can: { src: "/assets/cans/cookies_can.png", x: 592, y: 96, w: 256, ratio: 1760 / 720 },
+            pieces: [
+              { src: "/assets/ingredients/cookie_whole.png", ratio: 340 / 400, x: 368, y: 162, w: 148, rot: -12, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/cookie_half.png", ratio: 332 / 390, x: 952, y: 230, w: 156, rot: 14, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/cookie_crumbs.png", ratio: 328 / 344, x: 278, y: 472, w: 152, rot: -6, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/cookie_whole.png", ratio: 340 / 400, x: 1205, y: 452, w: 150, rot: 18, mirror: true, layer: "fruit" },
+              { src: "/assets/ingredients/cookie_half.png", ratio: 332 / 390, x: 950, y: 575, w: 152, rot: -18, mirror: true, layer: "fruit" },
+              { src: "/assets/ingredients/cookie_whole.png", ratio: 340 / 400, x: -24, y: 590, w: 268, rot: 10, mirror: false, layer: "corner" },
+              { src: "/assets/ingredients/cookie_crumbs.png", ratio: 328 / 344, x: 1272, y: 26, w: 214, rot: -15, mirror: false, layer: "corner" },
+            ],
+          },
+          {
+            name: "Chocolate",
+            word: "Chocolate",
+            bg: "#9B705A",
+            can: { src: "/assets/cans/chocolate_can.png", x: 592, y: 96, w: 256, ratio: 1760 / 720 },
+            pieces: [
+              { src: "/assets/ingredients/choc_square.png", ratio: 317 / 344, x: 378, y: 156, w: 132, rot: -8, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/choc_double.png", ratio: 230 / 416, x: 956, y: 252, w: 162, rot: 10, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/choc_curl.png", ratio: 249 / 370, x: 274, y: 486, w: 166, rot: -6, mirror: false, layer: "fruit" },
+              { src: "/assets/ingredients/choc_square.png", ratio: 317 / 344, x: 1218, y: 450, w: 140, rot: 22, mirror: true, layer: "fruit" },
+              { src: "/assets/ingredients/choc_double.png", ratio: 230 / 416, x: 948, y: 596, w: 166, rot: -14, mirror: true, layer: "fruit" },
+              { src: "/assets/ingredients/choc_square.png", ratio: 317 / 344, x: -20, y: 585, w: 254, rot: 16, mirror: false, layer: "corner" },
+              { src: "/assets/ingredients/choc_curl.png", ratio: 249 / 370, x: 1255, y: 38, w: 238, rot: -12, mirror: true, layer: "corner" },
+            ],
+          },
+        ];
+
+        const LAYER_FACTORS = {
+          word: 0.4,
+          shadow: 0.3,
+          bottle: 0.15,
+          fruit: 0.55,
+          corner: 0.75,
+        };
+
+        const COVER_TABLE = [
+          [0, 0],
+          [0.031, 0.006],
+          [0.134, 0.012],
+          [0.206, 0.023],
+          [0.278, 0.047],
+          [0.34, 0.07],
+          [0.412, 0.105],
+          [0.485, 0.158],
+          [0.546, 0.246],
+          [0.583, 0.55],
+          [0.62, 0.825],
+          [0.69, 0.9],
+          [0.79, 0.94],
+          [0.85, 0.956],
+          [0.93, 0.975],
+          [1, 1],
+        ];
+
+        const TRANSITION_MS = 970;
+        const AUTOPLAY_MS = 2600;
+        const PAUSE_AFTER_ACTION_MS = 6000;
+        const OPENING_EASING = "cubic-bezier(0.22, 0.8, 0.3, 1)";
+
+        const reducedMotionMQ = window.matchMedia("(prefers-reduced-motion: reduce)");
+        const heroSection = document.getElementById("home");
+        const stage = document.getElementById("stage");
+        const tabsNav = document.getElementById("ui-tabs");
+        const underlineEl = document.getElementById("tab-underline");
+        const logoEl = document.getElementById("ui-logo");
+        const accountEl = document.getElementById("ui-account");
+        const prevBtn = document.getElementById("btn-prev");
+        const shopEl = document.getElementById("ui-shop");
+        const nextBtn = document.getElementById("btn-next");
+
+        const slides = [];
+        const tabButtons = [];
+        const measureCanvas = document.createElement("canvas");
+        const measureCtx = measureCanvas.getContext("2d");
+
+        let currentIndex = 0;
+        let isTransitioning = false;
+        let lastInteraction = -Infinity;
+        let currentU = 1;
+        let isMobile = false;
+        let openingDone = false;
+        let heroInView = true;
+        const pendingAnims = [];
+
+        function cover(t) {
+          if (t <= 0) return 0;
+          if (t >= 1) return 1;
+          for (let i = 0; i < COVER_TABLE.length - 1; i++) {
+            const [t0, c0] = COVER_TABLE[i];
+            const [t1, c1] = COVER_TABLE[i + 1];
+            if (t >= t0 && t <= t1) {
+              const k = (t - t0) / (t1 - t0);
+              const s = k * k * (3 - 2 * k);
+              return c0 + (c1 - c0) * s;
+            }
+          }
+          return 1;
+        }
+
+        function easeOutQuad(x) {
+          return 1 - (1 - x) * (1 - x);
+        }
+
+        function clamp(val, min, max) {
+          return val < min ? min : val > max ? max : val;
+        }
+
+        function applyCrop(el, url, box, targetW) {
+          const [bx, by, bw, bh] = box;
+          const s = targetW / bw;
+          const bgSize = 2048 * s;
+          el.style.backgroundImage = `url("${url}")`;
+          el.style.width = `calc(${targetW} * var(--u))`;
+          el.style.height = `calc(${bh * s} * var(--u))`;
+          el.style.backgroundSize = `calc(${bgSize} * var(--u)) calc(${bgSize} * var(--u))`;
+          el.style.backgroundPosition = `calc(${-bx * s} * var(--u)) calc(${-by * s} * var(--u))`;
+          el.style.backgroundRepeat = "no-repeat";
+        }
+
+        function applyStandalone(el, url, targetW, ratio) {
+          el.style.backgroundImage = `url("${url}")`;
+          el.style.width = `calc(${targetW} * var(--u))`;
+          el.style.height = `calc(${targetW * ratio} * var(--u))`;
+          el.style.backgroundSize = "contain";
+          el.style.backgroundPosition = "center";
+          el.style.backgroundRepeat = "no-repeat";
+        }
+
+        function buildDOM() {
+          // Preload all cans, sheets, and standalone ingredient images
+          const preloadUrls = new Set();
+          FLAVOURS.forEach((f) => {
+            preloadUrls.add(f.can.src);
+            if (f.sheet) preloadUrls.add(f.sheet);
+            f.pieces.forEach((p) => {
+              if (p.src) preloadUrls.add(p.src);
+            });
+          });
+          preloadUrls.forEach((url) => {
+            const img = new Image();
+            img.src = url;
+          });
+
+          FLAVOURS.forEach((flavour, idx) => {
+            // Slide section
+            const section = document.createElement("section");
+            section.className = idx === 0 ? "slide is-active" : "slide";
+            section.style.backgroundColor = flavour.bg;
+            section.setAttribute("aria-label", `${flavour.name} protein drink`);
+            section.setAttribute("aria-hidden", idx === 0 ? "false" : "true");
+
+            const frame = document.createElement("div");
+            frame.className = "frame";
+
+            // 1. Word layer
+            const wordLayer = document.createElement("div");
+            wordLayer.className = "layer layer-word";
+            const wordEl = document.createElement("h1");
+            wordEl.className = "flavour-word";
+            wordEl.textContent = flavour.word;
+            wordLayer.appendChild(wordEl);
+
+            // 2. Shadow layer
+            const shadowLayer = document.createElement("div");
+            shadowLayer.className = "layer layer-shadow";
+            SHADOWS.forEach((sh) => {
+              const sEl = document.createElement("div");
+              sEl.className = "floor-shadow";
+              sEl.style.left = `calc(${sh.cx - sh.w / 2} * var(--u))`;
+              sEl.style.top = `calc(${sh.cy - sh.h / 2} * var(--u))`;
+              sEl.style.width = `calc(${sh.w} * var(--u))`;
+              sEl.style.height = `calc(${sh.h} * var(--u))`;
+              shadowLayer.appendChild(sEl);
+            });
+
+            // 3. Can layer (bottle layer slot for parallax)
+            const bottleLayer = document.createElement("div");
+            bottleLayer.className = "layer layer-bottle";
+            const canEl = document.createElement("div");
+            canEl.className = "bottle-sprite";
+            canEl.style.left = `calc(${flavour.can.x} * var(--u))`;
+            canEl.style.top = `calc(${flavour.can.y} * var(--u))`;
+            applyStandalone(canEl, flavour.can.src, flavour.can.w, flavour.can.ratio);
+            bottleLayer.appendChild(canEl);
+
+            // 4. Fruit/ingredient layer & 5. Corner layer
+            const fruitLayer = document.createElement("div");
+            fruitLayer.className = "layer layer-fruit";
+            const cornerLayer = document.createElement("div");
+            cornerLayer.className = "layer layer-corner";
+
+            flavour.pieces.forEach((p) => {
+              const outer = document.createElement("div");
+              outer.className = p.mirror ? "fruit-outer is-mirrored" : "fruit-outer";
+              outer.style.left = `calc(${p.x} * var(--u))`;
+              outer.style.top = `calc(${p.y} * var(--u))`;
+              outer.style.width = `calc(${p.w} * var(--u))`;
+
+              const inner = document.createElement("div");
+              inner.className = "fruit-inner";
+
+              if (p.src) {
+                outer.style.height = `calc(${p.w * p.ratio} * var(--u))`;
+                applyStandalone(inner, p.src, p.w, p.ratio);
+              } else {
+                const box = flavour.items[p.item];
+                const s = p.w / box[2];
+                outer.style.height = `calc(${box[3] * s} * var(--u))`;
+                applyCrop(inner, flavour.sheet, box, p.w);
+              }
+
+              inner.style.width = "100%";
+              inner.style.height = "100%";
+              inner.style.setProperty("--rot", `${p.rot}deg`);
+              inner.style.animationDuration = `${(3.2 + Math.random() * 1.8).toFixed(3)}s`;
+              inner.style.animationDelay = `${(-Math.random() * 4).toFixed(3)}s`;
+
+              outer.appendChild(inner);
+              if (p.layer === "corner") {
+                cornerLayer.appendChild(outer);
+              } else {
+                fruitLayer.appendChild(outer);
+              }
+            });
+
+            frame.appendChild(wordLayer);
+            frame.appendChild(shadowLayer);
+            frame.appendChild(bottleLayer);
+            frame.appendChild(fruitLayer);
+            frame.appendChild(cornerLayer);
+            section.appendChild(frame);
+            stage.appendChild(section);
+
+            slides.push({
+              el: section,
+              wordEl,
+              layers: {
+                word: wordLayer,
+                shadow: shadowLayer,
+                bottle: bottleLayer,
+                fruit: fruitLayer,
+                corner: cornerLayer,
+              },
+            });
+
+            // Nav tab button
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "tab-btn";
+            btn.textContent = flavour.name;
+            if (idx === 0) {
+              btn.setAttribute("aria-current", "true");
+            }
+            btn.addEventListener("click", () => {
+              markInteraction();
+              if (idx === currentIndex || isTransitioning) return;
+              goTo(idx, idx > currentIndex ? 1 : -1);
+            });
+            tabsNav.insertBefore(btn, underlineEl);
+            tabButtons.push(btn);
+          });
+        }
+
+        function measureInkWidthAt100(word, letterSpacingEm) {
+          if (!measureCtx) return word.length * 60;
+          measureCtx.font = '700 100px "Poppins", system-ui, sans-serif';
+          const hasNativeLS = "letterSpacing" in measureCtx;
+          if (hasNativeLS) {
+            measureCtx.letterSpacing = "0px";
+          }
+          const metrics = measureCtx.measureText(word);
+          const baseInk =
+            metrics.actualBoundingBoxLeft !== undefined &&
+            metrics.actualBoundingBoxRight !== undefined
+              ? metrics.actualBoundingBoxLeft + metrics.actualBoundingBoxRight
+              : metrics.width;
+          const trackingPx = (word.length - 1) * letterSpacingEm * 100;
+          return baseInk + trackingPx;
+        }
+
+        function layoutWords() {
+          const vw = window.innerWidth;
+          const maxWidth = isMobile ? Math.min(1440, vw / currentU) * 0.92 : 1330;
+          const fitWidth = isMobile ? maxWidth : 1400;
+
+          FLAVOURS.forEach((flavour, i) => {
+            const wordEl = slides[i].wordEl;
+            const defaultInk = measureInkWidthAt100(flavour.word, 0.005) * (445 / 100);
+            let F = 445;
+            let ls = 0.005;
+
+            if (defaultInk > maxWidth) {
+              ls = -0.035;
+              const tightInkAt100 = measureInkWidthAt100(flavour.word, ls);
+              F = Math.min(445, (fitWidth / tightInkAt100) * 100);
+            }
+
+            const baseline = 403.5 + (0.698 * F) / 2;
+            const top = baseline - 0.85 * F;
+
+            wordEl.style.fontSize = `calc(${F} * var(--u))`;
+            wordEl.style.letterSpacing = `${ls}em`;
+            wordEl.style.top = `calc(${top} * var(--u))`;
+          });
+        }
+
+        function updateUnderline(index, instant) {
+          const btn = tabButtons[index];
+          if (!btn) return;
+          if (instant) {
+            const prevTransition = underlineEl.style.transition;
+            underlineEl.style.transition = "none";
+            underlineEl.style.width = `${btn.offsetWidth}px`;
+            underlineEl.style.transform = `translateX(${btn.offsetLeft}px)`;
+            void underlineEl.offsetWidth;
+            underlineEl.style.transition = prevTransition;
+          } else {
+            underlineEl.style.width = `${btn.offsetWidth}px`;
+            underlineEl.style.transform = `translateX(${btn.offsetLeft}px)`;
+          }
+        }
+
+        function updateLayout(instantUnderline) {
+          const vw = window.innerWidth;
+          const vh = window.innerHeight;
+          isMobile = vw <= 820 || vh > vw;
+
+          document.documentElement.classList.toggle("is-mobile", isMobile);
+
+          if (isMobile) {
+            currentU = Math.min(vw / 640, Math.max(100, vh - 200) / 620);
+            document.documentElement.style.setProperty("--u", `${currentU}px`);
+            document.documentElement.style.setProperty("--fy", "8px");
+          } else {
+            currentU = Math.min(vw / 1440, vh / 900);
+            document.documentElement.style.setProperty("--u", `${currentU}px`);
+            document.documentElement.style.setProperty("--fy", "0px");
+          }
+
+          layoutWords();
+          updateUnderline(currentIndex, instantUnderline);
+        }
+
+        function setActiveTab(index) {
+          tabButtons.forEach((btn, i) => {
+            if (i === index) {
+              btn.setAttribute("aria-current", "true");
+            } else {
+              btn.removeAttribute("aria-current");
+            }
+          });
+          updateUnderline(index, reducedMotionMQ.matches);
+        }
+
+        function clearSlideStyles(slide) {
+          slide.el.style.clipPath = "";
+          slide.el.style.webkitClipPath = "";
+          Object.keys(slide.layers).forEach((key) => {
+            slide.layers[key].style.transform = "";
+          });
+        }
+
+        function goTo(targetIndex, dir) {
+          if (isTransitioning || targetIndex === currentIndex) return;
+          finishAllReveals();
+          const fromIdx = currentIndex;
+          const fromSlide = slides[fromIdx];
+          const toSlide = slides[targetIndex];
+
+          setActiveTab(targetIndex);
+
+          if (reducedMotionMQ.matches) {
+            fromSlide.el.classList.remove("is-active");
+            fromSlide.el.setAttribute("aria-hidden", "true");
+            clearSlideStyles(fromSlide);
+
+            toSlide.el.classList.add("is-active");
+            toSlide.el.setAttribute("aria-hidden", "false");
+            clearSlideStyles(toSlide);
+
+            heroSection.style.backgroundColor = FLAVOURS[targetIndex].bg;
+            currentIndex = targetIndex;
+            return;
+          }
+
+          isTransitioning = true;
+          const fw = 1440 * currentU;
+
+          // Prepare stacking: A stays on top (z-index 2), B becomes visible under A (z-index 1)
+          toSlide.el.classList.add("is-incoming");
+          toSlide.el.setAttribute("aria-hidden", "false");
+          fromSlide.el.setAttribute("aria-hidden", "true");
+
+          // Initial frame offsets
+          Object.keys(LAYER_FACTORS).forEach((key) => {
+            toSlide.layers[key].style.transform = `translate3d(${dir * LAYER_FACTORS[key] * fw}px, 0, 0)`;
+          });
+
+          const startTime = performance.now();
+
+          function step(now) {
+            const t = (now - startTime) / TRANSITION_MS;
+            const c = cover(clamp(t, 0, 1));
+            const kRaw = clamp((t - 0.5) / 0.42, 0, 1);
+            const k = easeOutQuad(kRaw);
+
+            // Clip A from right edge (forward) or left edge (backward)
+            const clip =
+              dir === 1
+                ? `inset(0 ${c * 100}% 0 0)`
+                : `inset(0 0 0 ${c * 100}%)`;
+            fromSlide.el.style.clipPath = clip;
+            fromSlide.el.style.webkitClipPath = clip;
+
+            // Drift A's 5 layers away
+            const driftX = -dir * c * 0.14 * fw;
+            const driftTransform = `translate3d(${driftX}px, 0, 0)`;
+            Object.keys(LAYER_FACTORS).forEach((key) => {
+              fromSlide.layers[key].style.transform = driftTransform;
+            });
+
+            // Parallax B's 5 layers in
+            const currentFW = 1440 * currentU;
+            Object.keys(LAYER_FACTORS).forEach((key) => {
+              const offset = dir * (1 - k) * LAYER_FACTORS[key] * currentFW;
+              toSlide.layers[key].style.transform = `translate3d(${offset}px, 0, 0)`;
+            });
+
+            if (t < 1 || k < 1) {
+              requestAnimationFrame(step);
+            } else {
+              fromSlide.el.classList.remove("is-active");
+              clearSlideStyles(fromSlide);
+
+              toSlide.el.classList.remove("is-incoming");
+              toSlide.el.classList.add("is-active");
+              clearSlideStyles(toSlide);
+
+              heroSection.style.backgroundColor = FLAVOURS[targetIndex].bg;
+              currentIndex = targetIndex;
+              isTransitioning = false;
+            }
+          }
+
+          requestAnimationFrame(step);
+        }
+
+        function goNext() {
+          goTo((currentIndex + 1) % FLAVOURS.length, 1);
+        }
+
+        function goPrev() {
+          goTo((currentIndex + FLAVOURS.length - 1) % FLAVOURS.length, -1);
+        }
+
+        function markInteraction() {
+          lastInteraction = performance.now();
+        }
+
+        function finishAllReveals() {
+          if (openingDone) return;
+          openingDone = true;
+          while (pendingAnims.length) {
+            try {
+              pendingAnims.pop().cancel();
+            } catch (_) {
+              // ignore
+            }
+          }
+          clearSlideStyles(slides[0]);
+          [logoEl, tabsNav, accountEl, prevBtn, shopEl, nextBtn].forEach((el) => {
+            el.classList.remove("reveal-hidden");
+          });
+        }
+
+        function runOpeningSequence() {
+          if (reducedMotionMQ.matches) {
+            finishAllReveals();
+            return;
+          }
+
+          const fw = 1440 * currentU;
+          const berryLayers = slides[0].layers;
+
+          Object.keys(LAYER_FACTORS).forEach((key) => {
+            const startX = LAYER_FACTORS[key] * fw;
+            const anim = berryLayers[key].animate(
+              [
+                { transform: `translate3d(${startX}px, 0, 0)` },
+                { transform: "translate3d(0, 0, 0)" },
+              ],
+              {
+                duration: 900,
+                delay: 0,
+                easing: OPENING_EASING,
+                fill: "both",
+              }
+            );
+            pendingAnims.push(anim);
+            anim.onfinish = () => {
+              berryLayers[key].style.transform = "";
+              anim.cancel();
+            };
+          });
+
+          const uiSequence = [
+            { el: logoEl, delay: 250 },
+            { el: tabsNav, delay: 330 },
+            { el: accountEl, delay: 410 },
+            { el: prevBtn, delay: 490 },
+            { el: shopEl, delay: 570 },
+            { el: nextBtn, delay: 650 },
+          ];
+
+          uiSequence.forEach(({ el, delay }, idx) => {
+            const anim = el.animate(
+              [
+                { opacity: 0, translate: "0 14px" },
+                { opacity: 1, translate: "0 0" },
+              ],
+              {
+                duration: 1000,
+                delay,
+                easing: OPENING_EASING,
+                fill: "both",
+              }
+            );
+            pendingAnims.push(anim);
+            anim.onfinish = () => {
+              el.classList.remove("reveal-hidden");
+              anim.cancel();
+              if (idx === uiSequence.length - 1) {
+                openingDone = true;
+              }
+            };
+          });
+        }
+
+        // Initialize DOM & initial layout
+        buildDOM();
+        updateLayout(true);
+
+        // Pre-position Berry layers off to the right before fonts finish if motion is enabled
+        if (!reducedMotionMQ.matches) {
+          const fw = 1440 * currentU;
+          Object.keys(LAYER_FACTORS).forEach((key) => {
+            slides[0].layers[key].style.transform = `translate3d(${LAYER_FACTORS[key] * fw}px, 0, 0)`;
+          });
+        } else {
+          finishAllReveals();
+        }
+
+        // 3s failsafe so nothing stays hidden if font loading stalls
+        const failsafeTimer = setTimeout(() => {
+          updateLayout(true);
+          finishAllReveals();
+        }, 3000);
+
+        // Launch opening sequence once fonts are ready
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(() => {
+            if (openingDone) return;
+            clearTimeout(failsafeTimer);
+            updateLayout(true);
+            runOpeningSequence();
+          });
+        } else {
+          clearTimeout(failsafeTimer);
+          runOpeningSequence();
+        }
+
+        // Controls
+        prevBtn.addEventListener("click", () => {
+          markInteraction();
+          goPrev();
+        });
+
+        nextBtn.addEventListener("click", () => {
+          markInteraction();
+          goNext();
+        });
+
+        window.addEventListener("keydown", (e) => {
+          if (!heroInView) return;
+          if (e.key === "ArrowLeft") {
+            markInteraction();
+            goPrev();
+          } else if (e.key === "ArrowRight") {
+            markInteraction();
+            goNext();
+          }
+        });
+
+        // Swipe & drag
+        let pointerActive = false;
+        let pointerStartX = 0;
+        let pointerStartY = 0;
+
+        stage.addEventListener("pointerdown", (e) => {
+          pointerActive = true;
+          pointerStartX = e.clientX;
+          pointerStartY = e.clientY;
+        });
+
+        window.addEventListener("pointerup", (e) => {
+          if (!pointerActive) return;
+          pointerActive = false;
+          const dx = e.clientX - pointerStartX;
+          const dy = e.clientY - pointerStartY;
+          if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+            markInteraction();
+            if (dx < 0) {
+              goNext();
+            } else {
+              goPrev();
+            }
+          }
+        });
+
+        window.addEventListener("pointercancel", () => {
+          pointerActive = false;
+        });
+
+        // Resize handler
+        let resizeRaf = 0;
+        window.addEventListener("resize", () => {
+          if (resizeRaf) cancelAnimationFrame(resizeRaf);
+          resizeRaf = requestAnimationFrame(() => {
+            updateLayout(true);
+            resizeRaf = 0;
+          });
+        });
+
+        // Keep Cart/Register non-jumping; allow logo (#home) and SHOP NOW (#products) to smooth scroll
+        [document.getElementById("ui-cart"), document.getElementById("ui-register")].forEach(
+          (el) => {
+            if (!el) return;
+            el.addEventListener("click", (e) => {
+              e.preventDefault();
+              markInteraction();
+            });
+          }
+        );
+
+        [logoEl, shopEl].forEach((el) => {
+          if (!el) return;
+          el.addEventListener("click", () => {
+            markInteraction();
+          });
+        });
+
+        // Expose safe hook for Interactive Flavor section's "View in Hero" action
+        window.__proLifeHeroGoTo = (idx) => {
+          markInteraction();
+          if (idx >= 0 && idx < FLAVOURS.length && idx !== currentIndex && !isTransitioning) {
+            goTo(idx, idx > currentIndex ? 1 : -1);
+          }
+        };
+
+        // Track hero visibility so autoplay & arrow keys pause gracefully when browsing lower sections
+        if ("IntersectionObserver" in window) {
+          const heroObserver = new IntersectionObserver(
+            (entries) => {
+              heroInView = entries.some((entry) => entry.isIntersecting);
+            },
+            { threshold: 0.25 }
+          );
+          heroObserver.observe(heroSection);
+        }
+
+        // Autoplay every 2600 ms when visible and idle >= 6 s
+        setInterval(() => {
+          if (document.hidden || !heroInView || isTransitioning) return;
+          if (performance.now() - lastInteraction < PAUSE_AFTER_ACTION_MS) return;
+          goNext();
+        }, AUTOPLAY_MS);
+
+        // React to live reduced-motion changes
+        reducedMotionMQ.addEventListener("change", () => {
+          if (reducedMotionMQ.matches) {
+            finishAllReveals();
+          }
+          updateUnderline(currentIndex, true);
+        });
+
+        /* ===================================================================
+           BELOW-HERO INTERACTIONS & MOTION SYSTEM
+           =================================================================== */
+
+        // Helper: apply exact Strawberry sheet crop inside any box
+        const STRAW_BOXES = {
+          1: [1190, 216, 561, 653],
+          2: [257, 1168, 604, 662],
+          3: [1240, 1169, 632, 686],
+        };
+
+        function setStrawCropEl(el, itemId, boxPx) {
+          const [bx, by, bw, bh] = STRAW_BOXES[itemId];
+          const s = boxPx / Math.max(bw, bh);
+          const w = bw * s;
+          const h = bh * s;
+          el.style.width = `${w}px`;
+          el.style.height = `${h}px`;
+          el.style.backgroundImage = `url("${STRAWBERRY_SHEET}")`;
+          el.style.backgroundSize = `${2048 * s}px ${2048 * s}px`;
+          el.style.backgroundPosition = `${-bx * s}px ${-by * s}px`;
+          el.style.backgroundRepeat = "no-repeat";
+        }
+
+        // Populate Strawberry product card floating accents
+        document.querySelectorAll("[data-straw-crop]").forEach((el) => {
+          const itemId = Number(el.getAttribute("data-straw-crop")) || 1;
+          setStrawCropEl(el, itemId, itemId === 1 ? 68 : 62);
+        });
+
+        // 1. Floating Glassmorphic Navigation Bar (shows cleanly after scrolling past Hero)
+        const glassWrap = document.getElementById("glass-nav-wrap");
+        const glassBurger = document.getElementById("glass-burger");
+        const glassMobileMenu = document.getElementById("glass-mobile-menu");
+        const navLinks = Array.from(document.querySelectorAll("#glass-links a"));
+        const trackedSections = ["home", "products", "about", "why", "contact"]
+          .map((id) => document.getElementById(id))
+          .filter(Boolean);
+
+        function closeMobileMenu() {
+          glassBurger.classList.remove("is-open");
+          glassBurger.setAttribute("aria-expanded", "false");
+          glassMobileMenu.classList.remove("is-open");
+          glassMobileMenu.setAttribute("aria-hidden", "true");
+        }
+
+        glassBurger.addEventListener("click", () => {
+          const open = !glassMobileMenu.classList.contains("is-open");
+          glassBurger.classList.toggle("is-open", open);
+          glassBurger.setAttribute("aria-expanded", open ? "true" : "false");
+          glassMobileMenu.classList.toggle("is-open", open);
+          glassMobileMenu.setAttribute("aria-hidden", open ? "false" : "true");
+        });
+
+        glassMobileMenu.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", closeMobileMenu);
+        });
+
+        function updateScrollUI() {
+          const sy = window.scrollY || window.pageYOffset;
+          const threshold = Math.max(240, heroSection.offsetHeight * 0.62);
+          const showNav = sy > threshold;
+          glassWrap.classList.toggle("is-visible", showNav);
+          if (!showNav && glassMobileMenu.classList.contains("is-open")) {
+            closeMobileMenu();
+          }
+
+          // Active link highlight
+          let activeId = "home";
+          const probe = sy + window.innerHeight * 0.34;
+          trackedSections.forEach((sec) => {
+            if (sec.offsetTop <= probe) {
+              activeId = sec.id;
+            }
+          });
+          navLinks.forEach((a) => {
+            a.classList.toggle("is-current", a.getAttribute("href") === `#${activeId}`);
+          });
+        }
+
+        // 2. Scroll-triggered Reveals
+        const revealEls = Array.from(document.querySelectorAll(".pl-reveal"));
+        if ("IntersectionObserver" in window && !reducedMotionMQ.matches) {
+          const revealObserver = new IntersectionObserver(
+            (entries, obs) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-in");
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.14, rootMargin: "0px 0px -40px 0px" }
+          );
+          revealEls.forEach((el) => revealObserver.observe(el));
+        } else {
+          revealEls.forEach((el) => el.classList.add("is-in"));
+        }
+
+        // 3. Subtle Scroll Parallax on Story Cans & CTA Peek Cans
+        const parallaxEls = Array.from(document.querySelectorAll("[data-parallax]"));
+        let scrollRaf = 0;
+
+        function updateParallax() {
+          if (reducedMotionMQ.matches) return;
+          const vh = window.innerHeight;
+          parallaxEls.forEach((el) => {
+            const parent = el.parentElement;
+            if (!parent) return;
+            const rect = parent.getBoundingClientRect();
+            const progress = (rect.top + rect.height / 2 - vh / 2) / vh;
+            const factor = parseFloat(el.getAttribute("data-parallax")) || 0;
+            const yShift = clamp(progress * factor * 320, -48, 48);
+            if (el.classList.contains("story-can--center")) {
+              el.style.transform = `translate3d(-50%, ${yShift.toFixed(1)}px, 0)`;
+            } else if (el.classList.contains("story-can--left")) {
+              el.style.transform = `translate3d(0, ${yShift.toFixed(1)}px, 0) rotate(-10deg)`;
+            } else if (el.classList.contains("story-can--right")) {
+              el.style.transform = `translate3d(0, ${yShift.toFixed(1)}px, 0) rotate(10deg)`;
+            } else if (el.classList.contains("cta-peek--left")) {
+              el.style.transform = `translate3d(0, ${yShift.toFixed(1)}px, 0) rotate(14deg)`;
+            } else if (el.classList.contains("cta-peek--right")) {
+              el.style.transform = `translate3d(0, ${yShift.toFixed(1)}px, 0) rotate(-14deg)`;
+            }
+          });
+        }
+
+        window.addEventListener(
+          "scroll",
+          () => {
+            if (scrollRaf) return;
+            scrollRaf = requestAnimationFrame(() => {
+              updateScrollUI();
+              updateParallax();
+              scrollRaf = 0;
+            });
+          },
+          { passive: true }
+        );
+        updateScrollUI();
+        updateParallax();
+
+        // 4. Interactive 3D Tilt on Product Cards (desktop fine pointers only)
+        if (window.matchMedia("(pointer: fine)").matches && !reducedMotionMQ.matches) {
+          document.querySelectorAll(".product-card").forEach((card) => {
+            let tiltRaf = 0;
+            card.addEventListener("pointermove", (e) => {
+              if (tiltRaf) cancelAnimationFrame(tiltRaf);
+              tiltRaf = requestAnimationFrame(() => {
+                const r = card.getBoundingClientRect();
+                const px = (e.clientX - r.left) / r.width - 0.5;
+                const py = (e.clientY - r.top) / r.height - 0.5;
+                card.style.setProperty("--ry", `${(px * 9).toFixed(2)}deg`);
+                card.style.setProperty("--rx", `${(-py * 8).toFixed(2)}deg`);
+              });
+            });
+            card.addEventListener("pointerleave", () => {
+              if (tiltRaf) cancelAnimationFrame(tiltRaf);
+              card.style.setProperty("--ry", "0deg");
+              card.style.setProperty("--rx", "0deg");
+            });
+          });
+        }
+
+        // 5. Interactive Flavor Experience ("Find Your Perfect Flavor.")
+        const FLAVOR_DATA = {
+          strawberry: {
+            heroIndex: 0,
+            tag: "Signature Berry",
+            title: "Strawberry",
+            desc: "Bright strawberry notes meet a smooth, chilled finish. Designed for moments when you want something refreshing, crisp, and effortlessly uplifting.",
+            profile: "Sweet & Bright",
+            texture: "Silky Smooth",
+            serve: "Ice Cold",
+            can: "/assets/cans/strawberry_can.png",
+            alt: "Pro Life Strawberry Protein Drink can",
+            props: [
+              { type: "straw", item: 1, size: 96, rot: -10 },
+              { type: "straw", item: 2, size: 102, rot: 14 },
+              { type: "straw", item: 3, size: 70, rot: -18 },
+            ],
+          },
+          cookies: {
+            heroIndex: 1,
+            tag: "Creamy Classic",
+            title: "Cookies & Cream",
+            desc: "Dark cocoa cookie character folded into smooth vanilla-cream tones. Crafted for a balanced, comforting sip wrapped in the cream edition can.",
+            profile: "Creamy & Rich",
+            texture: "Velvet Finish",
+            serve: "Well Chilled",
+            can: "/assets/cans/cookies_can.png",
+            alt: "Pro Life Cookies and Cream Protein Drink can",
+            props: [
+              { type: "img", src: "/assets/ingredients/cookie_whole.png", size: 96, rot: -12 },
+              { type: "img", src: "/assets/ingredients/cookie_half.png", size: 104, rot: 12 },
+              { type: "img", src: "/assets/ingredients/cookie_crumbs.png", size: 78, rot: -8 },
+            ],
+          },
+          chocolate: {
+            heroIndex: 2,
+            tag: "Rich Cocoa",
+            title: "Chocolate",
+            desc: "Deep, smooth chocolate character with a clean, rounded finish. Classic and unmistakably bold inside the signature matte brown can.",
+            profile: "Smooth Cocoa",
+            texture: "Full & Creamy",
+            serve: "Chilled",
+            can: "/assets/cans/chocolate_can.png",
+            alt: "Pro Life Chocolate Protein Drink can",
+            props: [
+              { type: "img", src: "/assets/ingredients/choc_square.png", size: 88, rot: -12 },
+              { type: "img", src: "/assets/ingredients/choc_double.png", size: 108, rot: 8 },
+              { type: "img", src: "/assets/ingredients/choc_curl.png", size: 84, rot: -6 },
+            ],
+          },
+        };
+
+        const FLAVOR_ORDER = ["strawberry", "cookies", "chocolate"];
+        const flavorStage = document.getElementById("flavor-stage");
+        const flavorPill = document.getElementById("flavor-pill");
+        const flavorTabs = Array.from(document.querySelectorAll("[data-flavor-tab]"));
+        const flavorBgLayers = Array.from(document.querySelectorAll("[data-bg]"));
+        const flavorCanImg = document.getElementById("flavor-can-img");
+        const flavorInfo = document.getElementById("flavor-info");
+        const flavorTag = document.getElementById("flavor-tag");
+        const flavorTitle = document.getElementById("flavor-title");
+        const flavorDesc = document.getElementById("flavor-desc");
+        const flavorNoteProfile = document.getElementById("flavor-note-profile");
+        const flavorNoteTexture = document.getElementById("flavor-note-texture");
+        const flavorNoteServe = document.getElementById("flavor-note-serve");
+        const flavorPropEls = [
+          document.getElementById("flavor-prop-1"),
+          document.getElementById("flavor-prop-2"),
+          document.getElementById("flavor-prop-3"),
+        ];
+        let activeFlavorKey = "strawberry";
+        let flavorSwapTimer = 0;
+
+        function renderFlavorProps(props) {
+          flavorPropEls.forEach((el, idx) => {
+            const p = props[idx];
+            el.style.backgroundImage = "";
+            el.style.backgroundSize = "";
+            el.style.backgroundPosition = "";
+            el.style.transform = `rotate(${p.rot}deg)`;
+            if (p.type === "straw") {
+              setStrawCropEl(el, p.item, p.size);
+            } else {
+              el.style.width = `${p.size}px`;
+              el.style.height = `${p.size}px`;
+              el.style.backgroundImage = `url("${p.src}")`;
+              el.style.backgroundSize = "contain";
+              el.style.backgroundPosition = "center";
+              el.style.backgroundRepeat = "no-repeat";
+            }
+          });
+        }
+
+        function updateFlavorPill(instant) {
+          const activeBtn = flavorTabs.find((b) => b.getAttribute("data-flavor-tab") === activeFlavorKey);
+          if (!activeBtn) return;
+          if (instant) {
+            const prev = flavorPill.style.transition;
+            flavorPill.style.transition = "none";
+            flavorPill.style.width = `${activeBtn.offsetWidth}px`;
+            flavorPill.style.transform = `translateX(${activeBtn.offsetLeft - 6}px)`;
+            void flavorPill.offsetWidth;
+            flavorPill.style.transition = prev;
+          } else {
+            flavorPill.style.width = `${activeBtn.offsetWidth}px`;
+            flavorPill.style.transform = `translateX(${activeBtn.offsetLeft - 6}px)`;
+          }
+        }
+
+        function setFlavor(key, immediate) {
+          const data = FLAVOR_DATA[key];
+          if (!data) return;
+          activeFlavorKey = key;
+
+          flavorStage.setAttribute("data-active", key);
+          flavorTabs.forEach((btn) => {
+            btn.setAttribute(
+              "aria-selected",
+              btn.getAttribute("data-flavor-tab") === key ? "true" : "false"
+            );
+          });
+          flavorBgLayers.forEach((layer) => {
+            layer.classList.toggle("is-active", layer.getAttribute("data-bg") === key);
+          });
+          updateFlavorPill(Boolean(immediate));
+
+          if (flavorSwapTimer) clearTimeout(flavorSwapTimer);
+
+          if (immediate || reducedMotionMQ.matches) {
+            flavorCanImg.src = data.can;
+            flavorCanImg.alt = data.alt;
+            flavorTag.textContent = data.tag;
+            flavorTitle.textContent = data.title;
+            flavorDesc.textContent = data.desc;
+            flavorNoteProfile.textContent = data.profile;
+            flavorNoteTexture.textContent = data.texture;
+            flavorNoteServe.textContent = data.serve;
+            renderFlavorProps(data.props);
+            return;
+          }
+
+          flavorCanImg.classList.add("is-swapping");
+          flavorInfo.classList.add("is-swapping");
+          flavorPropEls.forEach((el) => el.classList.add("is-swapping"));
+
+          flavorSwapTimer = setTimeout(() => {
+            flavorCanImg.src = data.can;
+            flavorCanImg.alt = data.alt;
+            flavorTag.textContent = data.tag;
+            flavorTitle.textContent = data.title;
+            flavorDesc.textContent = data.desc;
+            flavorNoteProfile.textContent = data.profile;
+            flavorNoteTexture.textContent = data.texture;
+            flavorNoteServe.textContent = data.serve;
+            renderFlavorProps(data.props);
+
+            requestAnimationFrame(() => {
+              flavorCanImg.classList.remove("is-swapping");
+              flavorInfo.classList.remove("is-swapping");
+              flavorPropEls.forEach((el) => el.classList.remove("is-swapping"));
+            });
+          }, 210);
+        }
+
+        flavorTabs.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const key = btn.getAttribute("data-flavor-tab");
+            if (key && key !== activeFlavorKey) {
+              setFlavor(key, false);
+            }
+          });
+        });
+
+        document.getElementById("flavor-next-btn").addEventListener("click", () => {
+          const nextIdx = (FLAVOR_ORDER.indexOf(activeFlavorKey) + 1) % FLAVOR_ORDER.length;
+          setFlavor(FLAVOR_ORDER[nextIdx], false);
+        });
+
+        document.getElementById("flavor-preview-hero").addEventListener("click", () => {
+          const targetIdx = FLAVOR_DATA[activeFlavorKey].heroIndex;
+          window.scrollTo({ top: 0, behavior: reducedMotionMQ.matches ? "auto" : "smooth" });
+          if (typeof window.__proLifeHeroGoTo === "function") {
+            setTimeout(() => window.__proLifeHeroGoTo(targetIdx), 260);
+          }
+        });
+
+        document.querySelectorAll("[data-select-flavor]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const key = btn.getAttribute("data-select-flavor");
+            setFlavor(key, false);
+            document.getElementById("flavors").scrollIntoView({
+              behavior: reducedMotionMQ.matches ? "auto" : "smooth",
+              block: "start",
+            });
+          });
+        });
+
+        document.querySelectorAll("[data-footer-flavor]").forEach((link) => {
+          link.addEventListener("click", () => {
+            const key = link.getAttribute("data-footer-flavor");
+            setFlavor(key, false);
+          });
+        });
+
+        // Initial flavor state & pill positioning on resize/font load
+        setFlavor("strawberry", true);
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(() => updateFlavorPill(true));
+        }
+        window.addEventListener("resize", () => updateFlavorPill(true));
+      })();
+    </script>
+  </body>
+</html>
